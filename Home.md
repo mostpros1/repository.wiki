@@ -7,19 +7,6 @@ Welcome to the Mostpros Wiki! This document serves as the central repository for
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
   - [Installation](#installation)
-  - [Configuration](#configuration)
-- [Usage](#usage)
-  - [Basic Examples](#basic-examples)
-  - [Advanced Features](#advanced-features)
-- [Contributing](#contributing)
-- [Code Structure](#code-structure)
-  - [Modules](#modules)
-  - [Classes](#classes)
-  - [Functions](#functions)
-- [Troubleshooting](#troubleshooting)
-- [FAQ](#faq)
-- [License](#license)
-- [Contact](#contact)
 
 ## Getting Started
 
