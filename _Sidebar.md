@@ -1,5 +1,5 @@
 ## :page_facing_up: **Research**
 
-## :: **Front-end**
+## :computer: **Front-end**
 
 ## :: **Back-end**
