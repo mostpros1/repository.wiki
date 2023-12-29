@@ -1,7 +1,7 @@
 ## :one: **Research**
 
-## :two: **Front-end**
+## :two: **App**
 
-## :three: **Back-end**
+## :three: **Web**
 
 ## :four: **Testing**
