@@ -25,19 +25,26 @@ This will open Cypress on a page in your browser.
 
 When Cypress is opened select your browser and choose 'end-to-end' to create a testfolder.
 ![e to e](https://github.com/mostpros1/repository/assets/39947787/bc832611-3eca-4f5d-b1f8-d3c8248ebb78)
-### step 5  Test testen 
-in je visual studio maak je een nieuw file in het map cypress met de naam TestWebsite.cy.js
+
+### step 5
+
+Make a new file with the name `TestWebsite.cy.js` in Visual Studio Code in the folder cypress.
+
 ![cypress web](https://github.com/mostpros1/repository/assets/39947787/9c7ee26a-883f-43db-887c-c1e881a1ce10)
 
-in deze file zit je je code de voorbeeld code zorgt dat cypress naar mostpros website bezoekt en kijkt als input field bestaat of niet en als bestaat moet cypress het word ( oh yes ) typen . 
-in het file TestWebsite.cy.js type het vologende code `describe('Testing searchbar functionality', () => {
+In this file we are gonna make a test with Cypress. In this test Cypress is gonna look for an input field on the Mostpros Amplify website with the code `cy.visit("https://main.d2j290dx5bs7ht.amplifyapp.com/")`. To check if there is an input field on the Amplify we use this code `cy.get('input').type('oh yes ')` and if there is an input field, Cypress will say 'oh yes'. 
+
+```
+describe('Testing searchbar functionality', () => {
     it('type in input', () => {
         cy.visit("https://main.d2j290dx5bs7ht.amplifyapp.com/")
 
         cy.get('input').type('oh yes ')
 
     })
-})`
+})
+```
+
 ![code](https://github.com/mostpros1/repository/assets/39947787/c375f85f-e374-4115-b7e6-ab5435ffa956)
 vervolgens ga je cypress openen en je kies je voor de file de wil je testen 
 
