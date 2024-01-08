@@ -4,7 +4,7 @@ prerequisites:
 2.
 ## Getting started
 ### First lets get the project set up on your computer!
-
+**Step 1: Cloning the repository**
 Using commandline:
 
 `git clone https://github.com/mostpros1/repository`
