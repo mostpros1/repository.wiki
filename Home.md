@@ -35,23 +35,41 @@ cd repository
 
 ### Backend Setup
 
-Our backend is managed with AWS Amplify. To download and configure AWS Amplify on your device:
+Our backend is managed with AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
-```
-amplify pull --appId d2j290dx5bs7ht --envName staging
-```
+**Hint: the pull command goes as follows:**
+```amplify pull --appId d2j290dx5bs7ht --envName staging```
+**Hint: you may also use the shortened version `amplify pull` if you have already pulled the amplify backend on your system.
 
-Running this will give you a few prompts.
-- Choose your default editor: Select whichever editor you use.
-- Choose the type of app that you're building: Javascript.
-- What type of Javascript framework are you using: react if you are working on the web version, or react-native if you are working on the app version.
-- Source directory path: Enter the path that the frontend is located at. For web this would be "/Frontend", for app this would be "/app".
-- Distribution Directory Path: For the web version enter "dist", for the app version leave it as is.
-- Build Command: Just press enter
-- Start Command: Just press enter
+#### For web developers:
+
+1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd web`.
+2. Put the backend files on your system by running the pull command listed above.
+3. Running step 2's command will prompt you to fill in some inputs:
+
+- Choose your default editor: Select `None`.
+- Choose the type of app that you're building: `Javascript`.
+- What type of Javascript framework are you using: `react`
+- Source directory path: `/web`
+- Distribution Directory Path: `dist`
+- Build Command: Leave this as is.
+- Start Command: Leave this as is.
 - Do you plan on modifying this backend: Yes
 
-The backend does not need to be started on a separate server. Every interaction with the backend is done through AWS.
+#### For app developers:
+
+1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd app`.
+2. Put the backend files on your system by running the pull command listed above.
+3. Running that command will prompt you to fill in some inputs:
+
+- Choose your default editor: Select `None`.
+- Choose the type of app that you're building: `Javascript`.
+- What type of Javascript framework are you using: `react-native`
+- Source directory path: `/app`
+- Distribution Directory Path: Leave this as is.
+- Build Command: Leave this as is.
+- Start Command: Leave this as is.
+- Do you plan on modifying this backend: Yes
 
 ## Getting Started
 
