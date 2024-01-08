@@ -1,2 +1,0 @@
-Om te kunnen testen, bezoek je de website alsof je een gewone bezoeker bent. Als klant probeer je de bestelling te plaatsen en controleer je of dit zonder problemen verloopt. Hiermee adviseer ik om stap voor stap op papier te schrijven wat de klant moet doen, wat werkt en wat volgens de website zou moeten werken. Als dat goed verloopt, kan je een checklist maken om aan te geven wat er goed is gegaan tijdens je test en wat niet. Hier is een voorbeeld.
-![Testing-checklist 1x](https://github.com/mostpros1/repository/assets/39947787/5be03b03-f8e8-44c1-ba67-c6983628e153)
