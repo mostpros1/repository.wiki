@@ -31,4 +31,4 @@ After that you choose a local path for where you want your repo to be(Make sure 
 **Step 2: Installing dependencies**
 
 Navigate to the app file in the repo and open a terminal and type: 
-`npm i`
+`npm i`  (you can also do this in a terminal inside of your text editor just make sure your terminal is opened in the right folder)
