@@ -1,7 +1,10 @@
 # App on-boarding guide 
+
 prerequisites:
-1. Make sure you are invited and have access to this github repo
-2.
+
+- [Node.js](https://nodejs.org/)
+- [npm](https://www.npmjs.com/)
+
 ## Getting started
 ### First lets get the project set up on your computer!
 **Step 1: Cloning the repository**
