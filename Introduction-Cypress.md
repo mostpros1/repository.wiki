@@ -64,3 +64,5 @@ Now you know how to work with Cypress and you've already finished your first tes
 Now you are all set to learn more and more about Cypress. Make sure to read the articles on [this page](https://github.com/mostpros1/repository/wiki/Testing-resources)
 
 
+Good luck! =)
+
