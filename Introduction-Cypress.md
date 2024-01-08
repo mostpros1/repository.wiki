@@ -46,3 +46,7 @@ je zult hier zien dat test is gelukt en cypress heeft de website mostpros gevond
 
 ![Knipsel resultaat](https://github.com/mostpros1/repository/assets/39947787/d745e289-57b7-42aa-9acf-dccd98bfd5ef)
 
+Om te kunnen testen, bezoek je de website alsof je een gewone bezoeker bent. Als klant probeer je de bestelling te plaatsen en controleer je of dit zonder problemen verloopt. Hiermee adviseer ik om stap voor stap op papier te schrijven wat de klant moet doen, wat werkt en wat volgens de website zou moeten werken. Als dat goed verloopt, kan je een checklist maken om aan te geven wat er goed is gegaan tijdens je test en wat niet. Hier is een voorbeeld. 
+![Testing-checklist 1x](https://github.com/mostpros1/repository/assets/39947787/eee61569-a27f-460d-b7b5-4f15dd8c36b3)
+
+
