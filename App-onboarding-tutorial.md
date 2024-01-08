@@ -7,7 +7,7 @@ prerequisites:
 
 Using commandline:
 
-git clone https://github.com/mostpros1/repository
+`git clone https://github.com/mostpros1/repository`
 
 and you should be set for this step
 
