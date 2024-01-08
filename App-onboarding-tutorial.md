@@ -7,6 +7,10 @@ prerequisites:
 
 Using commandline:
 
+git clone https://github.com/mostpros1/repository
+
+and you should be set for this step
+
 Using the github desktop app(download [here](https://desktop.github.com/) if you do not have it):
 
 We start by going to File > Clone in github desktop as seen in the screenshot
