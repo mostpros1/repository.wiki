@@ -40,9 +40,8 @@ Navigate to the app file in the repo and open a terminal and type:
 (you can also do this in a terminal inside of your text editor just make sure your terminal is opened in the right folder)
 
 **Step 3: Setting up the backend**
-Our backend is managed with AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
-#### For web developers:
+Our backend is managed with AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
 1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd app`
 2. Put the backend files on your system by running the following command
