@@ -53,13 +53,14 @@ Next you want to do is open Cypress and choose the file you want to test. In our
 
 ![Knipsel Testweb](https://github.com/mostpros1/repository/assets/39947787/a165de99-beef-4727-b753-57c34e8a069b)
 
-After the test has ran you will see that Cypress has found the Amplify website and that it contains
-je zult hier zien dat test is gelukt en cypress heeft de website mostpros gevonden en in het input failed het word (oh yes ) getypt. 
+After the test has ran you will see that Cypress has found the Amplify website and that it contains an input field with the words 'oh yes'.
 
 ![Knipsel resultaat](https://github.com/mostpros1/repository/assets/39947787/d745e289-57b7-42aa-9acf-dccd98bfd5ef)
 
+Now you know how to work with Cypress and you've already finished your first test! To expand your tests you can firstly write down your test goals with paper and pencil and test this with Cypress. Write your test results on the paper. After this you can setup your own checklist for future tests. An example of this below!
 
-Om te kunnen testen, bezoek je de website alsof je een gewone bezoeker bent. Als klant probeer je de bestelling te plaatsen en controleer je of dit zonder problemen verloopt. Hiermee adviseer ik om stap voor stap op papier te schrijven wat de klant moet doen, wat werkt en wat volgens de website zou moeten werken. Als dat goed verloopt, kan je een checklist maken om aan te geven wat er goed is gegaan tijdens je test en wat niet. Hier is een voorbeeld. 
 ![Testing-checklist 1x](https://github.com/mostpros1/repository/assets/39947787/eee61569-a27f-460d-b7b5-4f15dd8c36b3)
+
+Now you are all set to learn more and more about Cypress. Make sure to read the articles on [this page](https://github.com/mostpros1/repository/wiki/Testing-resources)
 
 
