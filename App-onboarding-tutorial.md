@@ -1,2 +1,7 @@
 # App on-boarding guide 
-## Lets lea how to get started with react-native development at Mostpros!
+prerequisites:
+1. Make sure you are invited and have access to this github repo
+2.
+### Getting started
+
+
