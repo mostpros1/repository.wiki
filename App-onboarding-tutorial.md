@@ -21,4 +21,4 @@ Another method is switching to the URL tab and copy and pasting this: https://gi
 
 ![image](https://github.com/mostpros1/repository/assets/55273830/9f5e487f-4542-4efd-bc93-0671c93ae41e)
 
-After that you choose a local path for where you want your repo to be(Make sure the folder where your repo goes is empty) 
+After that you choose a local path for where you want your repo to be(Make sure the folder where your repo goes is empty) and press clone.
