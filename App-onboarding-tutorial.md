@@ -40,3 +40,21 @@ Navigate to the app file in the repo and open a terminal and type:
 (you can also do this in a terminal inside of your text editor just make sure your terminal is opened in the right folder)
 
 **Step 3: Setting up the backend**
+Our backend is managed with AWS Amplify. To get the backend up and running on your system, follow these instructions:
+
+#### For web developers:
+
+1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd app`
+2. Put the backend files on your system by running the following command
+```amplify pull --appId d2j290dx5bs7ht --envName staging```
+3. Running step 2's command will prompt you to fill in some inputs:
+
+- Choose your default editor: Select `None`.
+- Choose the type of app that you're building: `Javascript`.
+- What type of Javascript framework are you using: `react-native`
+- Source directory path: `/app`
+- Distribution Directory Path: Leave this as is.
+- Build Command: Leave this as is.
+- Start Command: Leave this as is.
+- Do you plan on modifying this backend: Yes
+
