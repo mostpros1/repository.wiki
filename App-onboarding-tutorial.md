@@ -18,6 +18,7 @@ One method is selecting mostpros1/repository
 ![image](https://github.com/mostpros1/repository/assets/55273830/7e14dc41-6614-4cb8-97f7-49c01f7e3725)
 
 Another method is switching to the URL tab and copy and pasting this: https://github.com/mostpros1/repository in there like this
+
 ![image](https://github.com/mostpros1/repository/assets/55273830/9f5e487f-4542-4efd-bc93-0671c93ae41e)
 
 After that you choose a local path for where you want your repo to be(Make sure the folder where your repo goes is empty) 
