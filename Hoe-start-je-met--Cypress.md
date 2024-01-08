@@ -1,2 +1,0 @@
-Eerst download je Cypress door naar https://www.cypress.io/ te gaan. Vervolgens voer je het volgende commando in je terminal in: npm install cypress --save-dev. Als het geïnstalleerd is, typ je in de terminal npx cypress open. Hiermee laadt Cypress een aparte pagina, waardoor je naar de browser kunt gaan.
-Als Cypress geopend is, selecteer je je browser en kies je vervolgens 'end-to-end' om je testmap aan te maken.
