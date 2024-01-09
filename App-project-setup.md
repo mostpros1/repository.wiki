@@ -32,8 +32,6 @@ Navigate to the 'app' file in the repo, open a terminal, and type:
 
 Alternatively, you can do this in a terminal within your text editor, ensuring it's in the right folder.
 
-**Step 3: Setting up the backend**
-
 ## Step 3: Setting up the backend
 
 Our backend is managed with AWS Amplify. Follow these instructions:
