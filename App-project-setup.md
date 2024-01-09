@@ -1,4 +1,5 @@
 **Step 1: Cloning the repository**
+
 You can do this in two ways, one is using command line and the other is using the github desktop app
 Using command line:
 
