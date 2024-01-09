@@ -2,9 +2,9 @@
 
 ## Contents
 1. Introduction
- 1. Stacks and resources I am using here
- 2. Brief description of what we are going to create
- 3. Important things to know before starting to work on Web Chat
+ *  Stacks and resources I am using here
+ *  Brief description of what we are going to create
+ *  Important things to know before starting to work on Web Chat
 2.
 
 ## Introduction
