@@ -35,7 +35,7 @@ In here i am going to explain in detail what functions and GraphQL does and how 
 ### GrahpQL schema
 
 GraphQl Schema is a important amplify tool that we are using to make a Api for the chat.
-So to create a GrahpQL schema you have to go web/amplify/backend/api/schema.graphql, in there you find a model defines the value's you gonna use to send data to the appsync/database and back in the chat. so what we have in our model is:
+So to create a GrahpQL schema you have to go web/amplify/backend/api/schema.graphql, in there you find a model that defines the value's you gonna use to send data to the appsync/database and back in to the chat. so what we have in our model is:
 
 `type Chat @model @auth(rules: [{allow: public}]) {`
   `id: ID!`
@@ -45,11 +45,11 @@ So to create a GrahpQL schema you have to go web/amplify/backend/api/schema.grap
   `sortKey: String!`
 `}`
 
-* Id. that is the custom generated id of the chat
+* Id. that is the custom generated id for the chat
 * text. is the message in the chat
 * email. is the user in chat
-* members. are all the people registerd in a channel
-* sortKey. is the channel id that difines the unigue channel
+* members. are all the people registered in a channel
+* sortKey. is the channel id that defines the unigue channel
 
 if you want to add new rules or new additions that need to be updated, saved in database and shown in the chat by the api. then you have to make new value's in the graphql. if have added a new value in the graphql schema you have to push it to amplify and accept al the overwritings within the graphql for everything to update `amplify push`. If the folder graphql web/src/graphql isn't added or updated, you can fire this command `amplify codegen` in the terminal to update/add graphql.
 
