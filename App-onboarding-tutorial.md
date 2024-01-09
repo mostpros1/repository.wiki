@@ -57,3 +57,4 @@ Our backend is managed with AWS Amplify. To get the backend up and running on yo
 - Start Command: Leave this as is.
 - Do you plan on modifying this backend: Yes
 
+Now you should have your project set up
