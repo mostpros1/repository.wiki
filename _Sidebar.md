@@ -1,7 +1,7 @@
 ## 📱  **App**
 * [Prerequisites](https://github.com/mostpros1/repository/wiki/Prerequisites)
 * [App project setup](https://github.com/mostpros1/repository/wiki/App-project-setup)
-* [App onboarding tutorial](https://github.com/mostpros1/repository/wiki/App-onboarding-tutorial)
+* [Learning the environment](https://github.com/mostpros1/repository/wiki/Learning-the-work-environment)
 * [App resources](https://github.com/mostpros1/repository/wiki/App-resources)
 
 ## 💻  **Web**
