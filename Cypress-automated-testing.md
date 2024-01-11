@@ -19,7 +19,7 @@ name: Authentication Tests
 on:
   push:
     branches:
-      - 'develop'
+      - 'acceptance'
 
 jobs:
   authentication-tests:
@@ -44,7 +44,7 @@ jobs:
           start: npx vite --host
 
 ```
-Adjust the branch name in the on section to the branch you want to test (e.g., 'develop').
+Adjust the branch name in the on section to the branch you want to test (e.g., 'acceptance').
 
 ### Viewing Test Results
 1. Push the changes to GitHub.
