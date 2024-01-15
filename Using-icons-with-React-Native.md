@@ -23,7 +23,6 @@ import Icon from "@expo/vector-icons/MaterialIcons";
 **This is shown below:**
 
 ```
-export default function App() {
   return (
     <PaperProvider>
       <SafeAreaView>
