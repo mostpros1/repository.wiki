@@ -6,6 +6,7 @@
 
 ## 💻  **Web**
 * [Web chat](https://github.com/mostpros1/repository/wiki/Web-Chat)
+* [Payments (web)](https://github.com/mostpros1/repository/wiki/Payments)
 
 ## 📈  **Testing**
 * [Introduction Cypress](https://github.com/mostpros1/repository/wiki/Introduction-Cypress)
