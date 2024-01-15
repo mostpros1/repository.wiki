@@ -14,4 +14,4 @@
 
 ## 📝 **General**
 * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
-* 
+* [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
