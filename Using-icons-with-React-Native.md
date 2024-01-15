@@ -30,7 +30,6 @@ import Icon from "@expo/vector-icons/MaterialIcons";
        </SafeAreaView>
     </PaperProvider>
   );
-}
 ```
 
 **Use this list to find all available icons.**
