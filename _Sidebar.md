@@ -13,4 +13,5 @@
 * [Testing resources](https://github.com/mostpros1/repository/wiki/Testing-resources)
 
 ## 📝 **General**
-[Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
+* [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
+* 
