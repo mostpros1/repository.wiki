@@ -15,7 +15,7 @@ import Icon from "@expo/vector-icons/MaterialIcons";
 ```
 
 
-(If you are using another library, do not forget to change the name "MaterialIcons" to your respective library of choice.)
+(If you are using another library, do not forget to change the name "MaterialIcons" to the name of your respective library of choice.)
 
 
 **To begin using React Native Paper, we need to wrap our entire application with the PaperProvider. This ensures that the necessary props are passed down the tree of your application.**
