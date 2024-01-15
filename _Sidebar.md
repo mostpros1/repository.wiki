@@ -9,4 +9,5 @@
 
 ## 📈  **Testing**
 * [Introduction Cypress](https://github.com/mostpros1/repository/wiki/Introduction-Cypress)
+* [Automated testing](https://github.com/mostpros1/repository/wiki/Cypress-automated-testing)
 * [Testing resources](https://github.com/mostpros1/repository/wiki/Testing-resources)
