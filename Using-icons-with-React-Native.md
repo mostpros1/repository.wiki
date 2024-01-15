@@ -7,10 +7,10 @@
 
 **Enter the following code in the file where the icons will be placed, as an example we will be using the fictional App.js:**
 
-`import React from "react";
-import { StyleSheet } from "react-native";
-import { Provider as PaperProvider } from "react-native-paper";
-import Icon from "@expo/vector-icons/MaterialIcons"; `
+`import React from "react";`
+`import { StyleSheet } from "react-native";`
+`import { Provider as PaperProvider } from "react-native-paper";`
+`import Icon from "@expo/vector-icons/MaterialIcons"; `
 
 (If you are using another library, do not forget to change the name "MaterialIcons" to your respective library of choice.)
 
