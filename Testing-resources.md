@@ -5,6 +5,8 @@
 
 Other QA Testing resources
 
+* [Wikipedia] (https://en.wikipedia.org/wiki/Test-driven_development)
+* [Is quality worth cost] (https://martinfowler.com/articles/is-quality-worth-cost.html)
 * [Upwork](https://www.upwork.com/resources/what-is-qa-testing)
 * [Rubygarage](https://rubygarage.org/blog/qa-process-in-your-project)
 * [VTNetzwelt](https://www.vtnetzwelt.com/services/software-testing-services/)
