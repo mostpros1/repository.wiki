@@ -52,4 +52,5 @@ Monitoring the health of a test suite is crucial to ensure the reliability of yo
     - Conduct test suite health retrospectives to identify patterns in failures, flaky tests, and other issues. Use these insights to continuously improve the suite.
 
 Resources:
+- https://en.wikipedia.org/wiki/Test-driven_development
 - https://martinfowler.com/articles/is-quality-worth-cost.html
