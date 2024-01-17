@@ -10,6 +10,7 @@
 * [Payments (web)](https://github.com/mostpros1/repository/wiki/Payments)
 
 ## 📈  **Testing**
+* [Why don't we start coding?]
 * [Introduction Cypress](https://github.com/mostpros1/repository/wiki/Introduction-Cypress)
 * [Automated testing](https://github.com/mostpros1/repository/wiki/Cypress-automated-testing)
 * [Testing resources](https://github.com/mostpros1/repository/wiki/Testing-resources)
