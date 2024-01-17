@@ -50,3 +50,6 @@ Monitoring the health of a test suite is crucial to ensure the reliability of yo
     - Use test stubs and mocks to isolate components and reduce dependencies on external systems, making tests more predictable.
 - **Retrospectives**: 
     - Conduct test suite health retrospectives to identify patterns in failures, flaky tests, and other issues. Use these insights to continuously improve the suite.
+
+Resources:
+- https://martinfowler.com/articles/is-quality-worth-cost.html
