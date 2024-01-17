@@ -73,6 +73,10 @@ Well this is what we have in our Graphql schema. if need more information about 
 in this part i'll be discussing about the few important functions within my chat. Most of the functions are not hard to read if you have a good basic understandment of javascript or i do not know why you are here, anyway let's start.
 
 AWS withAuthenticator.
-So this a function from aws that gives the chat an registration check or form. so if you haven't already logged in Mostpros you'll be unable to view the chat and been given a registration form to login and use the chat, this way nobody can get into the chat without registration. This function stands at the end of the code by the export (it's literally one word but a important function).
+withAuthenticator is a function from aws that gives the chat an registration check or form. so if you haven't already logged in Mostpros you'll be unable to view the chat and been given a registration form to login and use the chat, this way nobody can get into the chat without registration. This function stands at the end of the code by the export (it's literally one word but a important function).
 
+Handlers.
+In the code i have multiple handlers functions but i am to documentate them in one because they're not so hard to read so i am going to take this brief.
+So in the code we have:
+* handleSendMessage, this is the main important handler that fetches
 
