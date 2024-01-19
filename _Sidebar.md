@@ -32,6 +32,7 @@
 ## 📝 **General**
 * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
 * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
+* [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
 * [UX/UI Design](https://github.com/mostpros1/repository/wiki/UX-UI-Design)
 * [Hosting](https://github.com/mostpros1/repository/wiki/Hosting)
 * [Monitoring](https://github.com/mostpros1/repository/wiki/Monitoring)
