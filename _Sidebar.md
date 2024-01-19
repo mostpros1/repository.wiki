@@ -13,7 +13,6 @@
 
 
 ## 💻  **Web**
-* [Web admin panel](https://github.com/mostpros1/repository/wiki/Web-admin-panel)
 * [Web user profile management](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
 * [Web payments](https://github.com/mostpros1/repository/wiki/Payments)
@@ -21,6 +20,7 @@
 * [Web chat](https://github.com/mostpros1/repository/wiki/Web-Chat)
 * [Web reviews](https://github.com/mostpros1/repository/wiki/Web-reviews)
 * [Web help](https://github.com/mostpros1/repository/wiki/Web-help)
+* [Web admin panel](https://github.com/mostpros1/repository/wiki/Web-admin-panel)
 
 ## 📈  **Testing**
 * [Why don't we start coding?](https://github.com/mostpros1/repository/wiki/Why-don't-we-start-coding%3F)
