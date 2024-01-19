@@ -4,6 +4,8 @@
 * [Learning the work environment](https://github.com/mostpros1/repository/wiki/Learning-the-work-environment)
 * [App resources](https://github.com/mostpros1/repository/wiki/App-resources)
 * [Icons](https://github.com/mostpros1/repository/wiki/Using-icons-with-React-Native)
+* [Search](https://github.com/mostpros1/repository/wiki/search)
+
 
 ## 💻  **Web**
 * [Web chat](https://github.com/mostpros1/repository/wiki/Web-Chat)
