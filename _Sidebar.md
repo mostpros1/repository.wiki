@@ -20,4 +20,5 @@
 
 ## 📝 **General**
 * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
+* [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
 * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
