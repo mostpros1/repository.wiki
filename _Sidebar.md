@@ -15,7 +15,7 @@
 ## 💻  **Web**
 * [Web user profile mngmt](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
-* [Web Payments)](https://github.com/mostpros1/repository/wiki/Payments)
+* [Web payments)](https://github.com/mostpros1/repository/wiki/Payments)
 * [Web booking & availability](https://github.com/mostpros1/repository/wiki/Web-booking-&-availability)
 * [Web chat](https://github.com/mostpros1/repository/wiki/Web-Chat)
 * [Web reviews](https://github.com/mostpros1/repository/wiki/Web-reviews)
