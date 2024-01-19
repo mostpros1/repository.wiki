@@ -13,6 +13,7 @@
 
 
 ## 💻  **Web**
+* [Web admin panel](https://github.com/mostpros1/repository/wiki/Web-admin-panel)
 * [Web user profile management](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
 * [Web payments](https://github.com/mostpros1/repository/wiki/Payments)
