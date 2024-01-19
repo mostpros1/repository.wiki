@@ -4,7 +4,7 @@
 * [Learning the work environment](https://github.com/mostpros1/repository/wiki/Learning-the-work-environment)
 * [App resources](https://github.com/mostpros1/repository/wiki/App-resources)
 * [Icons](https://github.com/mostpros1/repository/wiki/Using-icons-with-React-Native)
-* [App user profile mngmt](https://github.com/mostpros1/repository/wiki/App-user-profile-management)
+* [App user profile management](https://github.com/mostpros1/repository/wiki/App-user-profile-management)
 * [App search](https://github.com/mostpros1/repository/wiki/search)
 * [App payments](https://github.com/mostpros1/repository/wiki/App-payments)
 * [App booking & availability](https://github.com/mostpros1/repository/wiki/App-booking-&-availability)
@@ -13,9 +13,9 @@
 
 
 ## 💻  **Web**
-* [Web user profile mngmt](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
+* [Web user profile management](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
-* [Web payments)](https://github.com/mostpros1/repository/wiki/Payments)
+* [Web payments](https://github.com/mostpros1/repository/wiki/Payments)
 * [Web booking & availability](https://github.com/mostpros1/repository/wiki/Web-booking-&-availability)
 * [Web chat](https://github.com/mostpros1/repository/wiki/Web-Chat)
 * [Web reviews](https://github.com/mostpros1/repository/wiki/Web-reviews)
