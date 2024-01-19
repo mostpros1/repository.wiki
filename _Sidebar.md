@@ -19,7 +19,7 @@
 * [Web booking & availability](https://github.com/mostpros1/repository/wiki/Web-booking-&-availability)
 * [Web chat](https://github.com/mostpros1/repository/wiki/Web-Chat)
 * [Web reviews](https://github.com/mostpros1/repository/wiki/Web-reviews)
-
+* [Web help](https://github.com/mostpros1/repository/wiki/Web-help)
 
 ## 📈  **Testing**
 * [Why don't we start coding?](https://github.com/mostpros1/repository/wiki/Why-don't-we-start-coding%3F)
