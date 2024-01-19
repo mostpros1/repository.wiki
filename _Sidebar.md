@@ -41,4 +41,5 @@
 * [Reliability, availability & maintainability](https://github.com/mostpros1/repository/wiki/Reliability,-availability-&-maintainability)
 * [Security, risk & compliance](https://github.com/mostpros1/repository/wiki/Security,-risk-&-compliance)
 * [Localization](https://github.com/mostpros1/repository/wiki/Localization)
+* [APIs](https://github.com/mostpros1/repository/wiki/APIs)
 * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
