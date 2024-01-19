@@ -39,6 +39,6 @@
 * [Performance & scalability](https://github.com/mostpros1/repository/wiki/Performance-&-scalability)
 * [Portability & compatibility](https://github.com/mostpros1/repository/wiki/Portability-&-compatibility)
 * [Reliability, availability & maintainability](https://github.com/mostpros1/repository/wiki/Reliability,-availability-&-maintainability)
-* [Security & compliance](https://github.com/mostpros1/repository/wiki/Security-&-compliance)
+* [Security, risk & compliance](https://github.com/mostpros1/repository/wiki/Security-&-compliance)
 * [Localization](https://github.com/mostpros1/repository/wiki/Localization)
 * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
