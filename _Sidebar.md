@@ -5,7 +5,7 @@
 * [App resources](https://github.com/mostpros1/repository/wiki/App-resources)
 * [Icons](https://github.com/mostpros1/repository/wiki/Using-icons-with-React-Native)
 * [App onboarding home owner + dashboard](https://github.com/mostpros1/repository/wiki/App-onboarding-home-owner---dashboard)
-* [App onboarding home professional + dashboard](https://github.com/mostpros1/repository/wiki/App-onboarding-home-professional---dashboard)
+* [App onboarding pros + dashboard](https://github.com/mostpros1/repository/wiki/App-onboarding-home-professional---dashboard)
 * [App user profile management](https://github.com/mostpros1/repository/wiki/App-user-profile-management)
 * [App search](https://github.com/mostpros1/repository/wiki/search)
 * [App payments](https://github.com/mostpros1/repository/wiki/App-payments)
@@ -16,7 +16,7 @@
 
 ## 💻  **Web**
 * [Web onboarding home owner + dashboard](https://github.com/mostpros1/repository/wiki/Web-onboarding-home-owner---dashboard)
-* [Web onboarding home professional + dashboard](https://github.com/mostpros1/repository/wiki/Web-onboarding-home-professional---dashboard)
+* [Web onboarding pros + dashboard](https://github.com/mostpros1/repository/wiki/Web-onboarding-home-professional---dashboard)
 * [Web user profile management](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
 * [Web payments](https://github.com/mostpros1/repository/wiki/Payments)
