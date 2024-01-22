@@ -4,3 +4,4 @@ The Searchbar component encapsulates the search functionality, utilizing React s
 
 
 
+
