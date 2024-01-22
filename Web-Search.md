@@ -9,6 +9,8 @@ The Searchbar component is a React functional component responsible for renderin
 value (useState): Represents the current value of the search input.
 
 showList (useState): Manages the visibility of the search results dropdown.
+***
+
 
 **Event Handlers:**
 
