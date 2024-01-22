@@ -1,1 +1,0 @@
-Web onboarding home professional + dashboard
