@@ -19,22 +19,22 @@ The Searchbar component is a React functional component responsible for renderin
 
 ## 1. handleInputBlur
 
-Purpose:
+**Purpose:**
 
-This function handles the blur event on the search input. It checks if the blur event is not related to a dropdown item, and if so, it hides the search results dropdown.
+* This function handles the blur event on the search input. It checks if the blur event is not related to a dropdown item, and if so, it hides the search results dropdown.
 
-Parameters:
+**Parameters:**
 
-e (event): The blur event object.
+* e (event): The blur event object.
 
-Implementation:
+**Implementation:**
 
-Checks if the related target of the blur event exists and its class name is not equal to 'search_dropdown_item'.
-If the condition is met, it sets showList state to false to hide the search results dropdown.
+* Checks if the related target of the blur event exists and its class name is not equal to 'search_dropdown_item'.
+* If the condition is met, it sets showList state to false to hide the search results dropdown.
 
-Usage:
+**Usage:**
 
-This function is used as an onBlur event handler for the search input.
+* This function is used as an onBlur event handler for the search input.
 
 
 
