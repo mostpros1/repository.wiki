@@ -61,7 +61,7 @@ This function performs the search operation based on the current value of the se
 
 **Parameters:**
 
-None
+* None
 
 **Implementation:**
 
@@ -80,7 +80,7 @@ This variable limits the number of displayed search results by 'slicing' the arr
 
 **Parameters:**
 
-None
+* None
 
 **Implementation:**
 
@@ -88,8 +88,23 @@ Utilizes the slice method on the array of search results returned by the searchR
 
 **Usage:**
 
-This variable is employed when iterating through search results for rendering.
+* This variable is employed when iterating through search results for rendering.
 
+## 5. resultsRender
+
+This variable iterates through the sliced search results and generates Link elements for rendering in the search results dropdown.
+
+**Parameters:**
+
+* None
+
+**Implementation:**
+
+* Iterates through the array of sliced search results and creates a Link element for each result, displaying the specialist's name and task.
+
+**Usage:**
+
+* This variable is used to display search results in the dropdown.
 
 
 
