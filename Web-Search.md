@@ -11,11 +11,31 @@ The Searchbar component is a React functional component responsible for renderin
 * showList (useState): Manages the visibility of the search results dropdown.
 
 
-**Event Handlers:**
+## Event Handlers:
 
 * handleInputBlur(e): Handles the blur event on the search input. Closes the dropdown if the blur is not on a dropdown item.
 
 * handleInputFocus(): Handles the focus event on the search input. Sets showList to true to display the dropdown.
+
+## 1. handleInputBlur
+
+Purpose:
+
+This function handles the blur event on the search input. It checks if the blur event is not related to a dropdown item, and if so, it hides the search results dropdown.
+
+Parameters:
+
+e (event): The blur event object.
+
+Implementation:
+
+Checks if the related target of the blur event exists and its class name is not equal to 'search_dropdown_item'.
+If the condition is met, it sets showList state to false to hide the search results dropdown.
+
+Usage:
+
+This function is used as an onBlur event handler for the search input.
+
 
 
 
