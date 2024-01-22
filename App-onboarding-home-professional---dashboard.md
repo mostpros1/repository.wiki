@@ -1,1 +1,0 @@
-App onboarding home professional + dashboard
