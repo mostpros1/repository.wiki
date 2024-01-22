@@ -47,11 +47,11 @@ The Searchbar component is a React functional component responsible for renderin
 
 None
 
-* Implementation:
+**Implementation:**
 
 * Sets the showList state to true to make the search results dropdown visible.
 
-* Usage:
+**Usage:**
 
 * This function is used as an onFocus event handler for the search input.
 
