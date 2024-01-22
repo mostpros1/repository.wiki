@@ -37,6 +37,24 @@ The Searchbar component is a React functional component responsible for renderin
 * This function is used as an onBlur event handler for the search input.
 
 
+## 2. handleInputFocus
+
+Purpose:
+
+This function handles the focus event on the search input. It sets the showList state to true to display the search results dropdown.
+
+Parameters:
+
+None
+
+Implementation:
+
+Sets the showList state to true to make the search results dropdown visible.
+
+Usage:
+
+This function is used as an onFocus event handler for the search input.
+
 
 
 
