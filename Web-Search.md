@@ -57,38 +57,38 @@ None
 
 ## 3. searchResults
 
-Deze functie voert de zoekoperatie uit op basis van de huidige waarde van de zoekinvoer. Het zoekt door de specialists-gegevens naar overeenkomende resultaten in zowel de namen van specialisten als individuele taken.
+This function performs the search operation based on the current value of the search input. It searches through the specialist data for matching results in both specialist names and individual tasks.
 
 **Parameters:**
 
-Geen
+None
 
-**Implementatie:**
+**Implementation:**
 
-* Haalt de huidige zoekterm op door de invoerwaarde om te zetten naar kleine letters en spaties aan het begin en einde te verwijderen.
-* Zoekt naar overeenkomende taken in elke specialist, en maakt een array van taakresultaten met specialistennaam, taak en koppeling.
-* Zoekt naar overeenkomende specialisten op basis van namen, en maakt een array van specialistenresultaten met specialistennaam, taak en koppeling.
-* Combineert en retourneert zowel de taak- als de specialistenresultaten.
+* Retrieves the current search term by converting the input value to lowercase and removing leading and trailing spaces.
+* Searches for matching tasks in each specialist, creating an array of task results with specialist name, task, and link.
+* Searches for matching specialists based on names, creating an array of specialist results with specialist name, task, and link.
+* Combines and returns both task and specialist results.
 
-**Gebruik:**
+**Usage:**
 
-Deze functie wordt aangeroepen bij het genereren van zoekresultaten voor het renderen.
+This function is called when generating search results for rendering.
 
 ## 4. slicedResults
 
-Deze variabele beperkt het aantal weer te geven zoekresultaten door de array van zoekresultaten te 'slicen'. Het zorgt ervoor dat alleen de eerste 5 resultaten worden weergegeven.
+This variable limits the number of displayed search results by 'slicing' the array of search results. It ensures that only the first 5 results are shown.
 
-Parameters:
+**Parameters:**
 
-Geen
+None
 
-**Implementatie:**
+**Implementation:**
 
-Gebruikt de slice-methode op de array van zoekresultaten die wordt geretourneerd door de functie searchResults om de eerste 5 resultaten te verkrijgen.
+Utilizes the slice method on the array of search results returned by the searchResults function to obtain the first 5 results.
 
-**Gebruik:**
+**Usage:**
 
-Deze variabele wordt gebruikt bij het doorlopen van zoekresultaten voor het renderen.
+This variable is employed when iterating through search results for rendering.
 
 
 
