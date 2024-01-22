@@ -74,6 +74,22 @@ Geen
 
 Deze functie wordt aangeroepen bij het genereren van zoekresultaten voor het renderen.
 
+## 4. slicedResults
+
+Deze variabele beperkt het aantal weer te geven zoekresultaten door de array van zoekresultaten te 'slicen'. Het zorgt ervoor dat alleen de eerste 5 resultaten worden weergegeven.
+
+Parameters:
+
+Geen
+
+**Implementatie:**
+
+Gebruikt de slice-methode op de array van zoekresultaten die wordt geretourneerd door de functie searchResults om de eerste 5 resultaten te verkrijgen.
+
+**Gebruik:**
+
+Deze variabele wordt gebruikt bij het doorlopen van zoekresultaten voor het renderen.
+
 
 
 
