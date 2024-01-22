@@ -84,7 +84,7 @@ This variable limits the number of displayed search results by 'slicing' the arr
 
 **Implementation:**
 
-Utilizes the slice method on the array of search results returned by the searchResults function to obtain the first 5 results.
+* Utilizes the slice method on the array of search results returned by the searchResults function to obtain the first 5 results.
 
 **Usage:**
 
