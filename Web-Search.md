@@ -55,6 +55,25 @@ None
 
 * This function is used as an onFocus event handler for the search input.
 
+## 3. searchResults
+
+Deze functie voert de zoekoperatie uit op basis van de huidige waarde van de zoekinvoer. Het zoekt door de specialists-gegevens naar overeenkomende resultaten in zowel de namen van specialisten als individuele taken.
+
+**Parameters:**
+
+Geen
+
+**Implementatie:**
+
+* Haalt de huidige zoekterm op door de invoerwaarde om te zetten naar kleine letters en spaties aan het begin en einde te verwijderen.
+* Zoekt naar overeenkomende taken in elke specialist, en maakt een array van taakresultaten met specialistennaam, taak en koppeling.
+* Zoekt naar overeenkomende specialisten op basis van namen, en maakt een array van specialistenresultaten met specialistennaam, taak en koppeling.
+* Combineert en retourneert zowel de taak- als de specialistenresultaten.
+
+**Gebruik:**
+
+Deze functie wordt aangeroepen bij het genereren van zoekresultaten voor het renderen.
+
 
 
 
