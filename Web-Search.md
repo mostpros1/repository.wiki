@@ -1,6 +1,7 @@
 The Searchbar component encapsulates the search functionality, utilizing React state for managing input and dropdown visibility. It dynamically searches through the imported specialists data based on user input, displaying matching results in a dropdown. The component is modular and can be easily integrated into a larger application for user-friendly searching of specialists and tasks.
 
 **## 1. Searchbar Component**
+
 The Searchbar component is a React functional component responsible for rendering a search input field with a dropdown displaying matching results based on user input.
 
 **State:**
