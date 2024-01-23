@@ -76,7 +76,8 @@ AWS withAuthenticator.
 withAuthenticator is a function from aws that gives the chat an registration check or form. so if you haven't already logged in Mostpros you'll be unable to view the chat and been given a registration form to login and use the chat, this way nobody can get into the chat without registration. This function stands at the end of the code by the export (it's literally one word but a important function).
 
 Handlers.
-In the code i have multiple handlers functions but i am to documentate them in one because they're not so hard to read so i am going to take this brief.
+In the code i have multiple handlers functions that do variations small things to the chat
 So in the code we have:
-* handleSendMessage, this is the main important handler that fetches
+* handleSendMessage, this is the main important handler that fetches value's and id's out of GraphQL query and display them in the chat.
+* 
 
