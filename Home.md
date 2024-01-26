@@ -37,11 +37,21 @@ cd repository
 
 Our backend is managed with AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
+- First: `npm install -g @aws-amplify/cli`
+- Second: `amplify -v` returns the version number if the install is correct e.g.: `12.10.1`
+
+**Hint: before the below, ask for credentials of AWS first to leadership of MostPros**
+
 **Hint: the pull command goes as follows:**
+
 ```amplify pull --appId d2j290dx5bs7ht --envName staging```
-**Hint: you may also use the shortened version `amplify pull` if you have already pulled the amplify backend on your system.
+
+You may also use the shortened version `amplify pull` if you have already pulled the amplify backend on your system.
+Note: During amplify pull the files arrive at `/web`, and not as expected in `/web/src`. Update this manual or move the relevant files in the right directory. 
 
 #### For web developers:
+
+
 
 1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd web`.
 2. Put the backend files on your system by running the pull command listed above.
