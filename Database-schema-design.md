@@ -1,4 +1,4 @@
-Dynamodb
+DynamoDB
 * https://aws.amazon.com/dynamodb/
 
 Database schema design:
