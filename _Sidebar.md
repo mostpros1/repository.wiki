@@ -1,3 +1,18 @@
+## 📝 **General**
+* [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
+* [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
+* [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
+* [UX/UI Design](https://github.com/mostpros1/repository/wiki/UX-UI-Design)
+* [Hosting](https://github.com/mostpros1/repository/wiki/Hosting)
+* [Monitoring](https://github.com/mostpros1/repository/wiki/Monitoring)
+* [Performance & scalability](https://github.com/mostpros1/repository/wiki/Performance-&-scalability)
+* [Portability & compatibility](https://github.com/mostpros1/repository/wiki/Portability-&-compatibility)
+* [Reliability, availability & maintainability](https://github.com/mostpros1/repository/wiki/Reliability,-availability-&-maintainability)
+* [Security, risk & compliance](https://github.com/mostpros1/repository/wiki/Security,-risk-&-compliance)
+* [Localization](https://github.com/mostpros1/repository/wiki/Localization)
+* [APIs](https://github.com/mostpros1/repository/wiki/APIs)
+* [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
+
 ## 📱  **App**
 * [Prerequisites](https://github.com/mostpros1/repository/wiki/Prerequisites)
 * [App project setup](https://github.com/mostpros1/repository/wiki/App-project-setup)
@@ -32,18 +47,3 @@
 * [Introduction Cypress](https://github.com/mostpros1/repository/wiki/Introduction-Cypress)
 * [Automated testing](https://github.com/mostpros1/repository/wiki/Cypress-automated-testing)
 * [Testing resources](https://github.com/mostpros1/repository/wiki/Testing-resources)
-
-## 📝 **General**
-* [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
-* [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
-* [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
-* [UX/UI Design](https://github.com/mostpros1/repository/wiki/UX-UI-Design)
-* [Hosting](https://github.com/mostpros1/repository/wiki/Hosting)
-* [Monitoring](https://github.com/mostpros1/repository/wiki/Monitoring)
-* [Performance & scalability](https://github.com/mostpros1/repository/wiki/Performance-&-scalability)
-* [Portability & compatibility](https://github.com/mostpros1/repository/wiki/Portability-&-compatibility)
-* [Reliability, availability & maintainability](https://github.com/mostpros1/repository/wiki/Reliability,-availability-&-maintainability)
-* [Security, risk & compliance](https://github.com/mostpros1/repository/wiki/Security,-risk-&-compliance)
-* [Localization](https://github.com/mostpros1/repository/wiki/Localization)
-* [APIs](https://github.com/mostpros1/repository/wiki/APIs)
-* [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
