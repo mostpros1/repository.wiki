@@ -1,4 +1,4 @@
-Met programmeren is het belangrijk om goed na te denken. Hierbij een opzet voor het delen structureren van issues.
+Met programmeren is het belangrijk om goed na te denken. Hierbij een opzet voor het delen en structureren van issues.
 
 Before sharing a problem/bug/issue, please provide the following (this can be in Dutch or English):
 
