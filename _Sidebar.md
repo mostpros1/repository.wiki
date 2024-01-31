@@ -12,6 +12,7 @@
 * [Localization](https://github.com/mostpros1/repository/wiki/Localization)
 * [APIs](https://github.com/mostpros1/repository/wiki/APIs)
 * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
+* [Debugging](https://github.com/mostpros1/repository/wiki/debugging)
 
 ## 📱  **App**
 * [Prerequisites](https://github.com/mostpros1/repository/wiki/Prerequisites)
