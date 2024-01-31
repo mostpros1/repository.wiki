@@ -13,7 +13,7 @@ Steps to reproduce:
 - check these files
 - check these lines of code
 
-What I research so far:
+What I researched so far:
 
 Possibilities I see:
 
