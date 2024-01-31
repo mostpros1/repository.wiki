@@ -1,3 +1,6 @@
+## Git 
+For version control we use git. Here's the 'official' tutorial: https://git-scm.com/docs/gittutorial
+
 # Git Basics:
 ### Initialize a Repository:
 `git init`
