@@ -18,3 +18,7 @@ What I researched so far:
 Possibilities I see:
 
 Please advise.
+
+---
+Examples of debugging:
+- Tarik who was stuck and succeeded: https://github.com/mostpros1/repository/issues/240
