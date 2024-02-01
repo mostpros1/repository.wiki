@@ -51,7 +51,7 @@ So to create a GraphQL schema you have to go web/amplify/backend/api/schema.grap
 * members. are all the people registered in a channel
 * sortKey. is the channel id that defines the unigue channel
 
-if you want to add new rules or new a additions in the chat, then you have to make new value's in the graphql. if you have added a new value into the graphql schema you have to push amplify and accept all the overwritings within the graphql for everything to update `amplify push`. If the folder graphql web/src/graphql isn't there, addad or updated, you can fire this command `amplify codegen` (typescript) in the terminal to update/add graphql.
+if you want to add new rules or new a additions in the chat, then you have to make new value's in the graphql. if you have added a new value into the graphql schema you have to push amplify and accept all the overwritings within the graphql for everything to update `amplify push`. If the folder graphql web/src/graphql isn't there, added or updated, you can fire this command `amplify codegen` (typescript) in the terminal to update/add graphql.
 
 Within the graphql are some components that we are using to make/update/store chat messages. you can use these components by simply importing it into the file where the chat stands.
 little description what these componments do:
