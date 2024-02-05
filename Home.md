@@ -29,29 +29,31 @@ This repository contains the code for the Mostpros project. The following instru
 To get the code onto your machine, run the following commands:
 
 ```
-git clone [https://github.com/mostpros1/repository.git]
+git clone https://github.com/mostpros1/repository.git
 cd repository
 ```
 
+## Getting Started
+
 ### Backend Setup
 
-Our backend is managed with AWS Amplify. To get the backend up and running on your system, follow these instructions:
+Our backend is cloud-based and uses AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
-- First: `npm install -g @aws-amplify/cli`
-- Second: `amplify -v` returns the version number if the install is correct e.g.: `12.10.1`
+- Install the Amplify CLI globally with the following command:
+```npm install -g @aws-amplify/cli```
+- After installing the CLI, running `amplify -v` will return the version number. Use this to check if the install went well. Example of an output from a successful install: `12.10.1`
+- Depending on whether you're working on the web app or the mobile app, navigate to the corresponding folder using `cd web` or `cd app`, respectively.
 
-**Hint: before the below, ask for credentials of AWS first to leadership of MostPros**
+**Hint: Before running the upcoming command, ask for the login credentials to the Mostpros AWS account.**
 
-**Hint: the pull command goes as follows:**
-
+- Ask for the login details to the Mostpros AWS account. Once you have the credentials, install the Amplify backend configuration using the following command:
 ```amplify pull --appId d2j290dx5bs7ht --envName staging```
+If this fails, try removing the folders named `amplify` and rerun the command.
 
-You may also use the shortened version `amplify pull` if you have already pulled the amplify backend on your system.
-Note: During amplify pull the files arrive at `/web`, and not as expected in `/web/src`. Update this manual or move the relevant files in the right directory. 
+You may also use the shortened version `amplify pull` if you already have the Amplify backend on your system.
+Note: After running `amplify pull`, the files may end up in `/web` instead of `/web/src`. If that is the case, move the relevant files (`aws-exports.js` and `amplifyconfiguration.json`) to the `/web/src` folder.
 
 #### For web developers:
-
-
 
 1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd web`.
 2. Put the backend files on your system by running the pull command listed above.
@@ -81,32 +83,17 @@ Note: During amplify pull the files arrive at `/web`, and not as expected in `/w
 - Start Command: Leave this as is.
 - Do you plan on modifying this backend: Yes
 
-## Getting Started
-
 ### Start the application
 
-Navigate to the appropriate directory and install the necessary packages:
+- While still in the respective folder, install the NPM packages using `npm install`.
 
-If you're working on the web app:
-```
-cd ./web
-npm install
-```
-
-If you're working on the mobile app:
-```
-cd ./App
-npm install
-```
-
-
-To start the frontend locally:
+- To start the frontend locally:
 
 ```
 npm run dev
 ```
 
-To start the app locally:
+- To start the app locally:
 
 1. Download Expo (Go) [on the Play Store](https://play.google.com/store/apps/details?id=host.exp.exponent&pcampaignid=web_share) or [on the App Store](https://apps.apple.com/us/app/expo-go/id982107779)
 2. Run the following command and scan the QR code that pops up in the terminal using the Expo (Go) app:
