@@ -1,5 +1,6 @@
 ## 📝 **General**
 * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
+* [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
 * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
 * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
 * [UX/UI Design](https://github.com/mostpros1/repository/wiki/UX-UI-Design)
