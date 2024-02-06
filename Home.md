@@ -62,7 +62,7 @@ Note: After running `amplify pull`, the files may end up in `/web` instead of `/
 - Choose your default editor: Select `None`.
 - Choose the type of app that you're building: `Javascript`.
 - What type of Javascript framework are you using: `react`
-- Source directory path: `/web`
+- Source directory path: `src`
 - Distribution Directory Path: `dist`
 - Build Command: Leave this as is.
 - Start Command: Leave this as is.
@@ -77,7 +77,7 @@ Note: After running `amplify pull`, the files may end up in `/web` instead of `/
 - Choose your default editor: Select `None`.
 - Choose the type of app that you're building: `Javascript`.
 - What type of Javascript framework are you using: `react-native`
-- Source directory path: `/app`
+- Source directory path: `app`
 - Distribution Directory Path: Leave this as is.
 - Build Command: Leave this as is.
 - Start Command: Leave this as is.
