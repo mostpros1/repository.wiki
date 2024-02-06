@@ -3,9 +3,11 @@
 **These are some general tips and guidelines for our project**
 
 **How to setup your working environment**
+
 [Check out this page](https://github.com/mostpros1/repository/wiki/App-project-setup)`
 
 **Explaining the project file structure**
+
 Here is an example of how the project might look(this might be outdated by the time you read this):
 
 ![image](https://github.com/mostpros1/repository/assets/55273830/62bc5966-1915-42d3-86ff-365c097a6fcb)
