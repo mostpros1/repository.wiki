@@ -43,7 +43,7 @@ Here is an example of how the project might look(this might be outdated by the t
 /.expo: This folder is used to hold settings.json and devices.json if we ever need to use those.
 
 
-/app needs a more in depth explanation so here it is.
+**/app needs a more in depth explanation so here it is.**
 
 /app/Components: This is where you will find every single react component if you want to add something new, make a folder here with the name of the thing you are making and work in there.
 
