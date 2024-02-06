@@ -4,7 +4,7 @@
 
 **How to setup your working environment**
 
-[Check out this page](https://github.com/mostpros1/repository/wiki/App-project-setup)`
+[Check out this page](https://github.com/mostpros1/repository/wiki/App-project-setup)
 
 **Explaining the project file structure**
 
