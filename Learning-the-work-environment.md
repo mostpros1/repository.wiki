@@ -32,6 +32,7 @@ Here is an example of how the project might look(this might be outdated by the t
 
 
 ### Next we have some folders
+
 /node_modules: Never change anything in here this is all automatically generated and updated when using the npm install command in the root directory.
 
 /assets: This folder is used for keeping images, fonts, icons and any other non code files you might want in the project.
@@ -64,3 +65,27 @@ Here is an example of how the project might look(this might be outdated by the t
 /app/LandigPage.tsx: The page selected as initial route in /app/App.tsx its the first thing you see when you open the app.
 
 /app/types.d.ts: This is a list of all pages in the app with either undefined meaning you are passing no state or you divine a state with a type between swirly brackets like this: {email: string}.
+
+
+## Now some tutorials
+
+### How to add a new route/page to the navigation system
+
+1. Create a .tsx file with a function and a default export in it somewhere in the /app directory like so:
+
+![image](https://github.com/mostpros1/repository/assets/55273830/b3784833-d347-4ed7-ab40-f2206d5d364f)
+
+2. Navigate to /app/types.d.ts and add your route to the RootStackParamList with an undefined type like so(this type should only be changed if you want to pass a state to another file):
+
+![image](https://github.com/mostpros1/repository/assets/55273830/597774a5-5a9b-4a80-9452-55d0dcd86b96)
+
+3. Navigate to /app/App.tsx and import the component you made in step 1 using the following format `import [Name can be whatever you want] from "/file/path/to/component` at the top of the page like so:
+
+![image](https://github.com/mostpros1/repository/assets/55273830/fca5d9ea-cbf2-4cfd-a417-bf6a8987bcf1)
+
+4. Add a <Stack.Screen/> element inside of the <Stack.Navigator> </Stack.Navigator> with a name parameter(This will be the name you made in /app/types.d.ts) and a component parameter(this will be the name u created for your import in step 3) like so:
+
+![image](https://github.com/mostpros1/repository/assets/55273830/38792f4b-3666-4eca-98f9-a4f69677fbf9)
+
+congratulations you have added a route to the app!!
+
