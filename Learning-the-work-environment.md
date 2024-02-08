@@ -67,6 +67,34 @@ Here is an example of how the project might look(this might be outdated by the t
 
 ## Now some tutorials
 
+### Here's all the common elements you might use in react-native
+
+**View**
+
+**SafeAreaView**
+
+**ImageBackground**
+
+**PaperProvider**
+
+**Text**
+
+**Image**
+
+**Icon**
+
+**ScrollView**
+
+**Pressable**
+
+**TextInput**
+
+**NavigationContainer**
+
+**Stack.Navigator**
+
+**Stack.Screen**
+
 ### How to add a new route/page to the navigation system
 
 1. Create a .tsx file with a function and a default export in it somewhere in the /app directory like so:
@@ -103,3 +131,4 @@ congratulations you have added a route to the app!!
 
 1. Follow step one of option one
 2. Put navigation.navigate('Name of the route you want to navigate to')} in your function
+
