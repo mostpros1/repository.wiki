@@ -91,11 +91,15 @@ congratulations you have added a route to the app!!
 
 **There are two ways to do this, here's how:**
 
-**Option one** using a <Pressable></Pressable> element with a function inside of it.
+**Option one:** using a <Pressable></Pressable> element with a function inside of it.
 
 ![image](https://github.com/mostpros1/repository/assets/55273830/28e96d1d-1c25-4bb1-8c17-b109038e38d0)
 
 1. Add {navigation} in the function that's the highest in the hierarchy of the current file like "1" in the picture above
+
 2. Make a <Pressable></Pressable> element with onPress={() => navigation.navigate('Name of the route you want to navigate to')} inside of it like "2" in the picture above
 
-**Option two** Navigating from a function.
+**Option two:** Navigating from a function.
+
+1. Follow step one of option one
+2. Put navigation.navigate('Name of the route you want to navigate to')} in your function
