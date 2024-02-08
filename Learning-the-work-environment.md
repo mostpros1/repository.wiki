@@ -5,7 +5,7 @@
 
 [Check out this page](https://github.com/mostpros1/repository/wiki/App-project-setup)
 
-**Explaining the project file structure**
+### Explaining the project file structure
 
 Here is an example of how the project might look(this might be outdated by the time you read this):
 
