@@ -1,4 +1,3 @@
-# Learning the work environment
 ## This is a guide to everything you need to know to get integrated into app development at Mostpros
 
 ### How to setup your working environment
