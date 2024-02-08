@@ -1,8 +1,7 @@
 # Learning the work environment
 ## This is a guide to everything you need to know to get integrated into app development at Mostpros
-**These are some general tips and guidelines for our project**
 
-**How to setup your working environment**
+### How to setup your working environment
 
 [Check out this page](https://github.com/mostpros1/repository/wiki/App-project-setup)
 
