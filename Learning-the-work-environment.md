@@ -69,7 +69,7 @@ Here is an example of how the project might look(this might be outdated by the t
 
 ### Here's all the common elements you might use in react-native
 
-**View:** A fundamental building block in React Native, similar to <div> in web development. It's used for grouping and styling other components.
+**View:** A fundamental building block in React Native, similar to `<div>` in web development. It's used for grouping and styling other components.
 
 
 **SafeAreaView:** Ensures that content is displayed within safe boundaries, accounting for notches and device-specific features. Useful to prevent content from being obscured.
