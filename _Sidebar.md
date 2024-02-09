@@ -14,7 +14,7 @@
 * [APIs](https://github.com/mostpros1/repository/wiki/APIs)
 * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
 * [Debugging](https://github.com/mostpros1/repository/wiki/debugging)
-* [Disaster recovery](https://github.com/mostpros1/repository/wiki/Disaster_Recovery)
+* [Disaster recovery](https://github.com/mostpros1/repository/wiki/Disaster-Recovery)
 
 
 ## 📱  **App**
