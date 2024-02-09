@@ -1,10 +1,10 @@
-## Github Workflow
-For version control we use Git. You can find the official tutorial [here](https://git-scm.com/docs/gittutorial).
+## Version Control
+For version control we use Git. You can find the official tutorial [here](https://git-scm.com/docs/gittutorial), and install it [here](https://git-scm.com/downloads).
 
 ## Before you start
 You are required to fetch before you may push to a branch. Running `git pull` is the most common and effective way of doing so.
 
-### Make sure you are on the acceptance branch
+## Switching to the right branch
 `git status`
 
 ```cmd
@@ -22,7 +22,7 @@ If you are currently not on the right branch, checkout to the correct one and fe
 > git pull
 ```
 
-### Pull request
+## Pull request
 If you've completed a feature or major task that is ready to be integrated, you may open a pull request.
 
 - Navigate to the pull request page. Here you can open a pull request that will show others that you've finished your work and that it is ready for integration.
