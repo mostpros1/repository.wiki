@@ -69,31 +69,31 @@ Here is an example of how the project might look(this might be outdated by the t
 
 ### Here's all the common elements you might use in react-native
 
-**View**
+**View:** A fundamental building block in React Native, similar to <div> in web development. It's used for grouping and styling other components.
 
-**SafeAreaView**
+**SafeAreaView:** Ensures that content is displayed within safe boundaries, accounting for notches and device-specific features. Useful to prevent content from being obscured.
 
-**ImageBackground**
+**ImageBackground:** Allows you to set an image as the background for its child components. Useful for creating visually appealing layouts.
 
-**PaperProvider**
+**PaperProvider:** A component from the Material Design library, providing theming capabilities for Material Design components like Card and Button.
 
-**Text**
+**Text:** Represents text content in React Native. It can be styled and formatted similar to HTML text elements.
 
-**Image**
+**Image:** Renders images in the app. Supports various image formats and sources, including local and network images.
 
-**Icon**
+**Icon:** Typically used to display icons in the app, enhancing the visual appeal. Can be customized and sourced from various icon libraries.
 
-**ScrollView**
+**ScrollView:** Enables scrolling for content that overflows the screen. Useful for displaying long lists or content that doesn't fit in the viewport.
 
-**Pressable**
+**Pressable:** A touchable wrapper around components, providing touch feedback and handling onPress events. Can be used to create interactive elements.
 
-**TextInput**
+**TextInput:** A component for users to input text. It's similar to the HTML input element and is essential for forms and user input.
 
-**NavigationContainer**
+**NavigationContainer:** The root component for navigation in a React Native app. It manages the navigation state and provides navigation context to its descendants.
 
-**Stack.Navigator**
+**Stack.Navigator:** Part of the React Navigation library, it defines a stack-based navigation system. Screens are added to the stack, and users can navigate back and forth.
 
-**Stack.Screen**
+**Stack.Screen:** Represents a screen within a Stack.Navigator. Each screen is a unique component in the navigation stack and can be configured with various options.
 
 ### How to add a new route/page to the navigation system
 
