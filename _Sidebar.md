@@ -1,8 +1,8 @@
 ## 📝 **General**
 * **General workflow**
-  * Code conventions
+  * [Code conventions](https://github.com/mostpros1/repository/wiki/Code-Conventions)
   * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
-  * Github workflow
+  * [Github workflow](https://github.com/mostpros1/repository/wiki/Github-Workflow)
   * Github projects
   * [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
