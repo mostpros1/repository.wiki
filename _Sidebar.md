@@ -1,11 +1,15 @@
 ## 📝 **General**
 * **General workflow**
+  * Code conventions
   * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
+  * Github workflow
+  * Github projects
   * [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
   * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
   * [UX/UI Design](https://github.com/mostpros1/repository/wiki/UX-UI-Design)
 * **Tools**
+  * [AWS Business Logic](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
   * [Hosting](https://github.com/mostpros1/repository/wiki/Hosting)
   * [Monitoring](https://github.com/mostpros1/repository/wiki/Monitoring)
   * [Performance & scalability](https://github.com/mostpros1/repository/wiki/Performance-&-scalability)
