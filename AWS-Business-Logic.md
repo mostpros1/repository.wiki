@@ -25,13 +25,19 @@ https://aws.amazon.com/products/
 * AWS Pinpoint: https://aws.amazon.com/pinpoint/
 * AWS AppSync: https://aws.amazon.com/appsync/
 
+***
+
 **Database** https://aws.amazon.com/products/databases/
 * AWS DynamoDB: https://aws.amazon.com/dynamodb/
 * AWS ElasticCache: https://aws.amazon.com/elasticache/
 
+***
+
 **Cloud Storage** https://aws.amazon.com/products/storage/
 * AWS S3: https://aws.amazon.com/s3/
 * AWS Backup: https://aws.amazon.com/backup/
+
+***
 
 **Cloud Financial Mgmt** https://aws.amazon.com/aws-cost-management/
 * AWS Cost Explorer: https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
@@ -39,8 +45,12 @@ https://aws.amazon.com/products/
 * AWS Budgets: https://aws.amazon.com/aws-cost-management/aws-budgets/
 * AWS Cost and Usage Reports: https://aws.amazon.com/aws-cost-management/aws-cost-and-usage-reporting/
 
+***
+
 **Compute** https://aws.amazon.com/products/compute/
 * AWS Compute Optimizer: https://aws.amazon.com/compute-optimizer/
+
+***
 
 **Developer Tools** https://aws.amazon.com/products/developer-tools/
 * AWS CodeCatalyst: https://aws.amazon.com/codecatalyst/
@@ -51,18 +61,26 @@ https://aws.amazon.com/products/
 * AWS Device Farm: https://aws.amazon.com/device-farm/
 * AWS CodeStar: https://aws.amazon.com/codestar/
 
+***
+
 **Management and Governance** https://aws.amazon.com/products/management-and-governance/
 * AWS Cloudwatch: https://aws.amazon.com/cloudwatch/
 * AWS Auto Scaling: https://aws.amazon.com/autoscaling/
 * AWS Trusted Advisor: https://aws.amazon.com/premiumsupport/technology/trusted-advisor/
+
+***
 
 **Analytics** https://aws.amazon.com/big-data/datalakes-and-analytics/
 * AWS CloudSearch: https://aws.amazon.com/cloudsearch/
 * AWS Redshift: https://aws.amazon.com/redshift/
 * AWS Quicksight: https://aws.amazon.com/quicksight/
 
+***
+
 **Networking and content delivery** https://aws.amazon.com/products/networking/
 * AWS CloudFront: https://aws.amazon.com/cloudfront/
+
+***
 
 **Security, Identity, and Compliance** https://aws.amazon.com/products/security/
 * AWS Security Hub: https://aws.amazon.com/security-hub/
@@ -79,6 +97,8 @@ https://aws.amazon.com/products/
 * AWS Firewall Manager: https://aws.amazon.com/firewall-manager/
 * AWS Secrets Manager: https://aws.amazon.com/secrets-manager/
 * AWS Shield: https://aws.amazon.com/shield/
+
+***
 
 **Serverless** https://aws.amazon.com/serverless/
 * AWS Lambda: https://aws.amazon.com/lambda/
