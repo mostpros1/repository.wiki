@@ -11,6 +11,8 @@
 * Load balancer ([AWS ELB](https://aws.amazon.com/elasticloadbalancing/))
 * Object Storage ([AWS S3](https://aws.amazon.com/s3/))
 
+![Solution architecture](https://github.com/mostpros1/repository/assets/108460857/d113c132-76dd-45ae-9212-598be5f73190)
+
 ***
 
 **Potential AWS products:**
