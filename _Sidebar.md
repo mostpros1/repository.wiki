@@ -3,7 +3,7 @@
   * [Code conventions](https://github.com/mostpros1/repository/wiki/Code-Conventions)
   * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
   * [Github workflow](https://github.com/mostpros1/repository/wiki/Github-Workflow)
-  * Github projects
+  * [Github projects](https://github.com/mostpros1/repository/wiki/GitHub-Projects)
   * [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
   * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
