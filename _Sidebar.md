@@ -32,7 +32,7 @@
 * [App onboarding home owner + dashboard](https://github.com/mostpros1/repository/wiki/App-onboarding-home-owner-with-dashboard)
 * [App onboarding pros + dashboard](https://github.com/mostpros1/repository/wiki/App-onboarding-home-professional-with-dashboard)
 * [App user profile management](https://github.com/mostpros1/repository/wiki/App-user-profile-management)
-* [App search](https://github.com/mostpros1/repository/wiki/search)
+* [App search](https://github.com/mostpros1/repository/wiki/App-Search)
 * [App payments](https://github.com/mostpros1/repository/wiki/App-payments)
 * [App booking & availability](https://github.com/mostpros1/repository/wiki/App-booking-&-availability)
 * [App chat](https://github.com/mostpros1/repository/wiki/App-chat)
