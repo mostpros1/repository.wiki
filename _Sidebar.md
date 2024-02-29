@@ -8,6 +8,7 @@
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
   * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
   * [UX/UI Design](https://github.com/mostpros1/repository/wiki/UX-UI-Design)
+  * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
   * [AWS Business Logic](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
   * [Hosting](https://github.com/mostpros1/repository/wiki/Hosting)
