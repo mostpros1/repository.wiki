@@ -4,7 +4,7 @@ The purpose of sharing daily activity summaries is to keep the team informed abo
 ***
 
 **What did you work on:**
-Start with sharing a link to the issue which you've been working on. Then further explain by briefly outlining the tasks or projects you focused on during the day. Provide enough detail to convey the nature of your work without delving into unnecessary specifics.
+Start with sharing a link to the issue which you've been working on. Then continue by briefly outlining the tasks or projects you focused on during the day. Provide enough detail to convey the nature of your work without delving into unnecessary specifics.
 
 **What did you intend on doing:**
 State your intended goals or tasks for the day. This sets expectations and helps team members understand your priorities.
