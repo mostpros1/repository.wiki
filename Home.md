@@ -70,7 +70,7 @@ Note: After running `amplify pull`, the files may end up in `/web` instead of `/
 
 #### For app developers:
 
-1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd app`.
+1. Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd Mostprosapp`.
 2. Put the backend files on your system by running the pull command listed above.
 3. Running that command will prompt you to fill in some inputs:
 
