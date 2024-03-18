@@ -22,6 +22,8 @@ nothing to commit, working tree clean
 > CPR Template
 > After successful merge, pull.
 
+***
+
 
 If you are currently not on the right branch, checkout to the correct one and fetch/pull the current changes:
 
