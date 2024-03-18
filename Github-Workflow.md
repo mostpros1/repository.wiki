@@ -20,6 +20,7 @@ nothing to commit, working tree clean
 > To resolve the symptom of failed acceptance builds, we will pull from origin the acceptance branch.
 > Merge feature branch into acceptance locally.
 > CPR Template
+> After successful merge, pull.
 
 
 If you are currently not on the right branch, checkout to the correct one and fetch/pull the current changes:
