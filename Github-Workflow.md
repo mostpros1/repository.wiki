@@ -14,6 +14,13 @@ Your branch is up to date with 'origin/acceptance'.
 
 nothing to commit, working tree clean
 ```
+## Pull requests
+> Main & Acceptance Blocked for Push.
+> Changes only possible via pull request.
+> To resolve the symptom of failed acceptance builds, we will pull from origin the acceptance branch.
+> Merge feature branch into acceptance locally.
+> CPR Template
+
 
 If you are currently not on the right branch, checkout to the correct one and fetch/pull the current changes:
 
