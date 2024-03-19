@@ -2,6 +2,9 @@
 For version control we use Git. You can find the official tutorial [here](https://git-scm.com/docs/gittutorial), and install it [here](https://git-scm.com/downloads).
 
 ## Before you start
+
+![CI_CD](https://github.com/mostpros1/repository/assets/70891159/d03c3891-eb8d-4ed6-9e29-d4c1ead5d627)
+
 You are required to fetch before you may push to a branch. Running `git pull` is the most common and effective way of doing so.
 
 ## Switching to the right branch
@@ -14,16 +17,6 @@ Your branch is up to date with 'origin/acceptance'.
 
 nothing to commit, working tree clean
 ```
-## Pull requests
-> Main & Acceptance Blocked for Push.
-> Changes only possible via pull request.
-> To resolve the symptom of failed acceptance builds, we will pull from origin the acceptance branch.
-> Merge feature branch into acceptance locally.
-> CPR Template
-> After successful merge, pull.
-
-***
-
 
 If you are currently not on the right branch, checkout to the correct one and fetch/pull the current changes:
 
@@ -46,18 +39,16 @@ While on this next screen make sure that the base branch is set to the correct b
 
 **Note: If the green text above is red instead and reads "Can’t automatically merge.", don't worry. You may still create the pull request, you'll just have to solve merge issues.**
 
-- Describe the pull request.
-The title should be the name of the feature or the major change you've made (i.e "Created contact page"). The description should state what the feature is composed of.
+## Describe the pull request
 
-![image](https://github.com/domits1/Domits/assets/54837793/67e80e1a-a15b-4b0f-8535-ecd5c056fa03)
+### Related Issue
+Please link to the issue that this pull request is related to (#100 for example). If there is no related issue, please explain why this change is necessary.
 
-- Once you've filled in the information, you can finally create the pull request. From there on out, the Git master will take care of the following steps.
+### Proposed Changes
+Please provide a detailed description of the changes you're proposing with this pull request. Include any specific changes to the code, new files, or changes to existing files.
 
+### Mentions
+Mention the person or team responsible for reviewing the proposed changes (@Bekoo023). This notifies them that their review is needed.
 
-
-
-
-
-
-
-
+### Additional Information
+Include any additional information or context that might be necessary for understanding the pull request.
