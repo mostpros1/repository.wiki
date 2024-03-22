@@ -1,9 +1,9 @@
+![CI_CD](https://github.com/mostpros1/repository/assets/70891159/d03c3891-eb8d-4ed6-9e29-d4c1ead5d627)
+
 ## Version Control
 For version control we use Git. You can find the official tutorial [here](https://git-scm.com/docs/gittutorial), and install it [here](https://git-scm.com/downloads).
 
 ## Before you start
-
-![CI_CD](https://github.com/mostpros1/repository/assets/70891159/d03c3891-eb8d-4ed6-9e29-d4c1ead5d627)
 
 You are required to fetch before you may push to a branch. Running `git pull` is the most common and effective way of doing so.
 
