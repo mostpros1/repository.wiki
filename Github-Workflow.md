@@ -38,17 +38,3 @@ While on this next screen make sure that the base branch is set to the correct b
 ![image](https://github.com/mostpros1/repository/assets/70693040/c34f7d06-c8b0-41e6-9834-e07afe99be68)
 
 **Note: If the green text above is red instead and reads "Can’t automatically merge.", don't worry. You may still create the pull request, you'll just have to solve merge issues.**
-
-## Describe the pull request
-
-### Related Issue
-Please link to the issue that this pull request is related to (#100 for example). If there is no related issue, please explain why this change is necessary.
-
-### Proposed Changes
-Please provide a detailed description of the changes you're proposing with this pull request. Include any specific changes to the code, new files, or changes to existing files.
-
-### Mentions
-Mention the person or team responsible for reviewing the proposed changes (@Bekoo023). This notifies them that their review is needed.
-
-### Additional Information
-Include any additional information or context that might be necessary for understanding the pull request.
