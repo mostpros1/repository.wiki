@@ -22,12 +22,12 @@
 * HIL: Home Innovation Labs. Sustainable Value Creation.
 
 **Sprint doel UX/UI:**
-**Flowchart/Journeys offertestraat huiseigenaar + dashboard, onboardingflow vakspecialist + dashboard, search.**
-**Flowchart/Journeys chat. Include mail, notifications & favorites**
-**Appcenter (Overview page for apps within the app for home services, transport, daily services, ...)**
-**Scan - Pay (request, group cost, cashback) - Jobs - Wallet (Coupons, Cards, Bookings, Tickets)**
-**Legal center/happiness guarantee. **
-**Final screens in figma at the top. Other screens at the bottom.**
+* Flowchart/Journeys offertestraat huiseigenaar + dashboard, onboardingflow vakspecialist + dashboard, search.
+* Flowchart/Journeys chat. Include mail, notifications & favorites**
+* Appcenter (Overview page for apps within the app for home services, transport, daily services, ...)
+* Scan - Pay (request, group cost, cashback) - Jobs - Wallet (Coupons, Cards, Bookings, Tickets)
+* Legal center/happiness guarantee.
+* Final screens in figma at the top. Other screens at the bottom.
 
 **Sprint duur:**
 * 11 maart 2024 tot 25 maart 2024 ( 2 weken )
