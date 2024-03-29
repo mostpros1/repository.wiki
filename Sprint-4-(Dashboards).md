@@ -3,7 +3,7 @@
 * [Sprint 2](https://github.com/mostpros1/repository/wiki/Sprint-2-(App))
 * [Sprint 3](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
 
-**Sprint doel: **
+**Sprint doel:**
 * Iteraties sprint 1, 2 & 3 (db, onboardings, dashboards, search, hire, chat, pay)
 * Db & data pipelines. (Timon, Bekir, Matthew, Tim S.)
 * User mgmt web/app. (Timon, Bekir)
@@ -29,7 +29,7 @@
 * Flowcharts Scan - Pay (request, group cost, cashback) - Jobs - Wallet (Coupons, Cards, Jobs, Tickets)
 * Flowcharts Legal center/happiness guarantee. 
 
-**Sprint duur: **
+**Sprint duur:**
 * 25 maart 2024 tot 8 april 2024 ( 2 weken )
 
 **Sprint planning meeting:**
