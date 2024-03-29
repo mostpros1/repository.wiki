@@ -3,6 +3,7 @@
   * [Code conventions](https://github.com/mostpros1/repository/wiki/Code-Conventions)
   * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
   * [Github workflow](https://github.com/mostpros1/repository/wiki/Github-Workflow)
+  * [Sprints](https://github.com/mostpros1/repository/wiki/Mostpros-Sprints)
   * [Github projects](https://github.com/mostpros1/repository/wiki/GitHub-Projects)
   * [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
