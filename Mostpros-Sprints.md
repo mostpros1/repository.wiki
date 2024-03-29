@@ -1,7 +1,9 @@
 * [Scrum guide](https://scrumguides.org/scrum-guide.html)
-* Sprint 1
-* Sprint 2
-* Sprint 3
-* Sprint 4
-* Sprint 5
-* Sprint 6
+* [Sprint 1 Web](https://github.com/mostpros1/repository/wiki/Sprint-1-(Web))
+* [Sprint 2 App](https://github.com/mostpros1/repository/wiki/Sprint-2-(App))
+* [Sprint 3 Web/App](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
+* [Sprint 4 Dashboards](https://github.com/mostpros1/repository/wiki/Sprint-4-(Dashboards))
+* [Sprint 5 Chat/Pay](https://github.com/mostpros1/repository/wiki/Sprint-5-(Chat-payments))
+* [Sprint 6 Reviews](https://github.com/mostpros1/repository/wiki/Sprint-6-(Reviews))
+* [Sprint 7 QA Testing](https://github.com/mostpros1/repository/wiki/Sprint-7-(QA-Testing))
+* [Sprint 8 API's](https://github.com/mostpros1/repository/wiki/Sprint-8-(API's))
