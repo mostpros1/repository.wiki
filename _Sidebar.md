@@ -8,7 +8,7 @@
   * [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
   * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
-  * [UX/UI Design](https://github.com/mostpros1/repository/wiki/UX-UI-Design)
+  * [UX/UI Design Sprints](https://github.com/mostpros1/repository/wiki/UX-UI-Design-Sprints/)
   * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
   * [AWS Business Logic](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
