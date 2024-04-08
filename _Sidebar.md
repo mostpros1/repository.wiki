@@ -1,5 +1,5 @@
 ## 📝 **General**
-* **General workflow**
+* **Commercial**
   * [Sprints](https://github.com/mostpros1/repository/wiki/Mostpros-Sprints)
   * [Github projects](https://github.com/mostpros1/repository/wiki/GitHub-Projects)
   * [UX/UI Design Sprints](https://github.com/mostpros1/repository/wiki/UX-UI-Design-Sprints/)
