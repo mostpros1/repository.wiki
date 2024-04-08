@@ -1,14 +1,15 @@
 ## 📝 **General**
 * **General workflow**
+  * [Sprints](https://github.com/mostpros1/repository/wiki/Mostpros-Sprints)
+  * [Github projects](https://github.com/mostpros1/repository/wiki/GitHub-Projects)
+  * [UX/UI Design Sprints](https://github.com/mostpros1/repository/wiki/UX-UI-Design-Sprints/)
+* **General workflow**
   * [Code conventions](https://github.com/mostpros1/repository/wiki/Code-Conventions)
   * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
   * [Github workflow](https://github.com/mostpros1/repository/wiki/Github-Workflow)
-  * [Sprints](https://github.com/mostpros1/repository/wiki/Mostpros-Sprints)
-  * [Github projects](https://github.com/mostpros1/repository/wiki/GitHub-Projects)
   * [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
   * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
-  * [UX/UI Design Sprints](https://github.com/mostpros1/repository/wiki/UX-UI-Design-Sprints/)
   * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
   * [AWS Business Logic](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
