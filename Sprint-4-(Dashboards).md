@@ -51,8 +51,17 @@
 * Feedback en reflectie
 * Aanpassingen bespreken voor volgende sprint (retrospective)
 
+Eerder AWS ticket openen met Cloud experts voor CI/CD pipeline fixes (Bekir)
+Wiki aanpassen van staging naar acceptance (Timon)
+Verbeterde versie van de dashboards (Jasmeet/Dani)
+
 **Sprint retrospective**
 * Dit is verbeteringen voor volgende sprint bespreken
+
+Jasmeet: Hoger tempo door slimmer samen te werken als team ipv alleen individueel.
+Stefan: Half 9 standaard starten ma/vr. Clockify extensie vanaf 8 april gebruiken voor issues/taken vanaf 15 minuten.
+Bekir: Betere omschrijving voor de acties die ondernomen zijn of die nog ondernomen dienen te worden. Geef elkaar hier feedback op.
+Timon: Database schema delen en optimaliseren. Overzicht maken welke (Lambda) functies er geschreven moeten worden voor dynamische content.  
 
 **Sprint milestones**
 * Website: Reviews main: https://github.com/mostpros1/repository/issues/124 
