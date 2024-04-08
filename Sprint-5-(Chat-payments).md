@@ -6,8 +6,8 @@
 
 **Sprint doel:**
 * Iteraties sprint 1, 2, 3 & 4 (db, onboardings, dashboards, search, hire, chat, pay)
-* Chat
-* Payments
+* [Chat](https://github.com/mostpros1/repository/milestone/13)
+* [Payments](https://github.com/mostpros1/repository/milestone/5)
 
 **Extra**
 * Research 
@@ -17,8 +17,8 @@
 * Flowcharts/Wireframes offertestraat huiseigenaar + dashboard, onboardingflow vakspecialist + dashboard, search.
 * Flowcharts chat. Include mail, notifications & favorites
 * Flowcharts reviews
-* Flowcharts appcenter (Overview page for apps within the app for home services, transport, daily services, ...)
-* Flowcharts Scan - Pay (request, group cost, cashback) - Jobs - Wallet (Coupons, Cards, Jobs, Tickets)
+* Flowcharts Appcenter (Overview page for apps within the app for home services, transport, daily services, ...)
+* Flowcharts App Scan - Pay (request, group cost, cashback) - Jobs - Wallet (Coupons, Cards, Jobs, Tickets)
 * Flowcharts Legal center/happiness guarantee. 
 
 **Sprint duur:**
@@ -47,15 +47,15 @@
 * Dit is verbeteringen voor volgende sprint bespreken
 
 **Sprint milestones**
-* Website: Reviews main: https://github.com/mostpros1/repository/issues/124 
-* App: Reviews main: https://github.com/mostpros1/repository/issues/125 
+* [Chat](https://github.com/mostpros1/repository/milestone/13)
+* [Payments](https://github.com/mostpros1/repository/milestone/5)
 
 **Verdeling**
-* Matthew: Sprint 1t/m5, app development
-* Tim Seiljhouwer: Product management
+* Matthew: Product management, sprint 1t/m5
+* Tim Seijlhouwer: Product management
 * Bekir: Lead web/app dev, database, booking & availability
 * Timon: Web lead, Database, backend
-* Dani: App lead
+* Dani: App lead, Frontend
 * Stijn: Design customer journeys
 * Jasmeet: Front-end, onboarding & dashboards
 * Abdel: Quick fixes, medium fixes
