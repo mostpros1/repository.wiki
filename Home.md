@@ -47,7 +47,7 @@ Our backend is cloud-based and uses AWS Amplify. To get the backend up and runni
 **Hint: Before running the upcoming command, ask for the login credentials to the Mostpros AWS account.**
 
 - Ask for the login details to the Mostpros AWS account. Once you have the credentials, install the Amplify backend configuration using the following command:
-```amplify pull --appId d2j290dx5bs7ht --envName staging```
+```amplify pull --appId d2j290dx5bs7ht --envName acceptance```
 If this fails, try removing the folders named `amplify` and rerun the command.
 
 You may also use the shortened version `amplify pull` if you already have the Amplify backend on your system.
