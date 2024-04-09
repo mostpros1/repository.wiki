@@ -1,6 +1,6 @@
 Sprint issues backlog
-[Web Github projects](https://github.com/orgs/mostpros1/projects/5)
-[App Github projects](https://github.com/orgs/mostpros1/projects/6/views/1)
+* [Web Github projects](https://github.com/orgs/mostpros1/projects/5)
+* [App Github projects](https://github.com/orgs/mostpros1/projects/6)
 
 Github projects can be found here:
 
