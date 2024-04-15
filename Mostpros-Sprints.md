@@ -4,6 +4,7 @@
 * [Sprint 3 Web/App](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
 * [Sprint 4 Dashboards](https://github.com/mostpros1/repository/wiki/Sprint-4-(Dashboards))
 * [Sprint 5 Chat/Pay](https://github.com/mostpros1/repository/wiki/Sprint-5-(Chat-payments))
-* [Sprint 6 Reviews](https://github.com/mostpros1/repository/wiki/Sprint-6-(Reviews))
-* [Sprint 7 QA Testing](https://github.com/mostpros1/repository/wiki/Sprint-7-(QA-Testing))
-* [Sprint 8 API's](https://github.com/mostpros1/repository/wiki/Sprint-8-(API's))
+* [Sprint 6 QA Testing](https://github.com/mostpros1/repository/wiki/Sprint-(QA-Testing))
+-
+* [Sprint X Reviews](https://github.com/mostpros1/repository/wiki/Sprint-(Reviews))
+* [Sprint X API's](https://github.com/mostpros1/repository/wiki/Sprint-(API's))
