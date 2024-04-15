@@ -1,11 +1,10 @@
-**Sprint 8**
+**Sprint X**
 * [Sprint 1](https://github.com/mostpros1/repository/wiki/Sprint-1-(Web))
 * [Sprint 2](https://github.com/mostpros1/repository/wiki/Sprint-2-(App))
 * [Sprint 3](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
 * [Sprint 4](https://github.com/mostpros1/repository/wiki/Sprint-4-(Dashboards))
 * [Sprint 5](https://github.com/mostpros1/repository/wiki/Sprint-5-(Chat-payments))
-* [Sprint 6](https://github.com/mostpros1/repository/wiki/Sprint-6-(Reviews))
-* [Sprint 7](https://github.com/mostpros1/repository/wiki/Sprint-7-(QA-Testing))
+* [Sprint 6](https://github.com/mostpros1/repository/wiki/Sprint-(QA-Testing))
 ***
 
 
