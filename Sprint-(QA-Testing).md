@@ -1,27 +1,21 @@
-**Sprint 7**
+**Sprint 6**
 * [Sprint 1](https://github.com/mostpros1/repository/wiki/Sprint-1-(Web))
 * [Sprint 2](https://github.com/mostpros1/repository/wiki/Sprint-2-(App))
 * [Sprint 3](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
 * [Sprint 4](https://github.com/mostpros1/repository/wiki/Sprint-4-(Dashboards))
 * [Sprint 5](https://github.com/mostpros1/repository/wiki/Sprint-5-(Chat-payments))
-* [Sprint 6](https://github.com/mostpros1/repository/wiki/Sprint-6-(Reviews))
 
 **Sprint goal:**
 * Iterations sprint 1, 2, 3, 4 & 5 (db, onboardings, dashboards, search, hire, chat, pay)
-* QA Testing Cypress
-* QA Testing Jest
+* Wiki docs [testing 101](https://github.com/mostpros1/repository/wiki/Testing-101), [checklist](https://github.com/mostpros1/repository/wiki/Checklist-Testing), [AWS testing tools](https://github.com/mostpros1/repository/wiki/AWS-testing-tools), [Cypress/Jest](https://github.com/mostpros1/repository/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
+* [Milestone QA Testing Jest and Cypress](https://github.com/mostpros1/repository/milestone/18)
 
-**Extra**
-* Research 
 
 **Sprint doel UX/UI:**
 * Intention is to be 1 or 2 sprints ahead of engineering
 * Flowcharts/Wireframes quotation wizard home owners + dashboard, onboardingflow home professionals + dashboard, search.
 * Flowcharts chat. Include mail, notifications & favorites
 * Flowcharts reviews
-* Flowcharts appcenter (Overview page for apps within the app for home services, transport, daily services, ...)
-* Flowcharts Scan - Pay (request, group cost, cashback) - Jobs - Wallet (Coupons, Cards, Jobs, Tickets)
-* Flowcharts Legal center/happiness guarantee. 
 
 **Sprint duration:**
 * 6 may - 20 may 2024 ( 2 weeks )
