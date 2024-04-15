@@ -1,4 +1,4 @@
-**Mostpros sprint 6**
+**Mostpros sprint X**
 * [Sprint 1](https://github.com/mostpros1/repository/wiki/Sprint-1-(Web))
 * [Sprint 2](https://github.com/mostpros1/repository/wiki/Sprint-2-(App))
 * [Sprint 3](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
