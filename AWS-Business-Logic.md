@@ -13,6 +13,14 @@
 
 ![Solution architecture](https://github.com/mostpros1/repository/assets/108460857/d113c132-76dd-45ae-9212-598be5f73190)
 
+Hosting
+Monitoring
+Performance & scalability
+Portability & compatibility
+Reliability, availability & maintainability
+Security, risk & compliance
+Localization
+
 ***
 
 **Potential AWS products:**
