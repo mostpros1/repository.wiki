@@ -13,13 +13,6 @@
   * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
   * [AWS Business Logic](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
-  * [Hosting](https://github.com/mostpros1/repository/wiki/Hosting)
-  * [Monitoring](https://github.com/mostpros1/repository/wiki/Monitoring)
-  * [Performance & scalability](https://github.com/mostpros1/repository/wiki/Performance-&-scalability)
-  * [Portability & compatibility](https://github.com/mostpros1/repository/wiki/Portability-&-compatibility)
-  * [Reliability, availability & maintainability](https://github.com/mostpros1/repository/wiki/Reliability,-availability-&-maintainability)
-  * [Security, risk & compliance](https://github.com/mostpros1/repository/wiki/Security,-risk-&-compliance)
-  * [Localization](https://github.com/mostpros1/repository/wiki/Localization)
   * [APIs](https://github.com/mostpros1/repository/wiki/APIs)
   * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
   * [Debugging](https://github.com/mostpros1/repository/wiki/debugging)
