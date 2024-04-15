@@ -57,6 +57,7 @@
 ## 📈  **Testing**
 * [Testing 101](https://github.com/mostpros1/repository/wiki/Testing-101)
 * [Checklist testing](https://github.com/mostpros1/repository/wiki/Checklist-Testing)
+* [AWS testing tools](https://github.com/mostpros1/repository/wiki/AWS-testing-tools)
 * [Cypress and Jest](https://github.com/mostpros1/repository/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
 * [Automated testing](https://github.com/mostpros1/repository/wiki/Cypress-automated-testing)
 * [Testing resources](https://github.com/mostpros1/repository/wiki/Testing-resources)
