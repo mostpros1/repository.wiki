@@ -13,6 +13,12 @@
 
 ![Solution architecture](https://github.com/mostpros1/repository/assets/108460857/d113c132-76dd-45ae-9212-598be5f73190)
 
+
+
+***
+
+**Potential AWS products:**
+https://aws.amazon.com/products/
 * Hosting
 * Monitoring
 * Performance & scalability
@@ -20,11 +26,6 @@
 * Reliability, availability & maintainability
 * Security, risk & compliance
 * Localization
-
-***
-
-**Potential AWS products:**
-https://aws.amazon.com/products/
 
 ***
 
