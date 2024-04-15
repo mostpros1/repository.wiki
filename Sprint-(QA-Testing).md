@@ -18,17 +18,17 @@
 * Flowcharts reviews
 
 **Sprint duration:**
-* 6 may - 20 may 2024 ( 2 weeks )
+* 22 april - 6 may 2024 ( 2 weeks )
 
 **Sprint planning meeting:**
-* 6 may 2024
+* 22 april 2024
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on expenses
 * Definition of done (per issue?)
 
 **Sprint review:**
-* 20 may 2024
+* 6 may 2024
 * Duration of review = 1 - 2 hours
 * All stakeholders present
 
@@ -43,7 +43,7 @@
 * Improvements next sprint
 
 **Sprint milestones**
-* QA Testing
+* [QA Testing](https://github.com/mostpros1/repository/milestone/18)
 
 **Responsibilities team**
 * Matthew: Product management, Sprint 1t/m7, app development
