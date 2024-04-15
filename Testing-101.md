@@ -17,6 +17,15 @@ Here are main areas with questions to ask when taking over an application with t
    - Are there parts of the application that cause concern, and do you have the means to address these?
    - Can you describe your deployment process, including details on automation, tools, frequency, and handling of unsuccessful deployments?
 
+**Testing and Deployment**:
+   - Analysis of requirements
+   - Planning tests
+   - Test case development or checklists
+   - Test execution or completing checklists
+   - Verification.
+   - Retesting fixed bugs and performing regression testing.
+   - Documentation and reporting.
+
 
 Next: [Your checklist for testing](https://github.com/mostpros1/repository/wiki/Checklist-Testing)
 
@@ -24,3 +33,9 @@ Next: [Your checklist for testing](https://github.com/mostpros1/repository/wiki/
 Resources:
 - https://en.wikipedia.org/wiki/Test-driven_development
 - https://martinfowler.com/articles/is-quality-worth-cost.html
+- https://www.upwork.com/resources/what-is-qa-testing
+- https://rubygarage.org/blog/qa-process-in-your-project
+- https://www.vtnetzwelt.com/services/software-testing-services
+
+
+
