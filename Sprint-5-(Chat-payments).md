@@ -43,10 +43,17 @@
 * Feedback en reflectie
 * Aanpassingen bespreken voor volgende sprint (retrospective)
 
-Alle dashboard tabs dynamisch maken
+Basis van chat/payments is gebouwd. 
+Chat werkt al wel tweezijdig. 
+Onboarding flows komt ook steeds meer structuur in.
+Dashboards frontend zijn gebouwd. 
 
 **Sprint retrospective**
 * Dit is verbeteringen voor volgende sprint bespreken
+
+Alle dashboard tabs dynamisch maken
+Meer quick/medium fixes toevoegen.
+QA testing onboardings en dashboards. 
 
 **Sprint milestones**
 * [Chat](https://github.com/mostpros1/repository/milestone/13)
