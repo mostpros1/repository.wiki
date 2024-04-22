@@ -51,9 +51,9 @@ Dashboards frontend zijn gebouwd.
 **Sprint retrospective**
 * Dit is verbeteringen voor volgende sprint bespreken
 
-Alle dashboard tabs dynamisch maken
-Meer quick/medium fixes toevoegen.
-QA testing onboardings en dashboards. 
+* Alle dashboard tabs dynamisch maken.
+* Meer quick/medium fixes toevoegen.
+* QA testing onboardings en dashboards. 
 
 **Sprint milestones**
 * [Chat](https://github.com/mostpros1/repository/milestone/13)
