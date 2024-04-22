@@ -43,7 +43,7 @@
 * Feedback en reflectie
 * Aanpassingen bespreken voor volgende sprint (retrospective)
 
-Dashboard tab dynamisch maken
+Alle dashboard tabs dynamisch maken
 
 **Sprint retrospective**
 * Dit is verbeteringen voor volgende sprint bespreken
