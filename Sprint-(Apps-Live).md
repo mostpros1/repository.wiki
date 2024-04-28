@@ -1,9 +1,9 @@
 **Sprint 7 (Apps Live)**
-* [Sprint 1](https://github.com/mostpros1/repository/wiki/Sprint-1-(Web))
-* [Sprint 2](https://github.com/mostpros1/repository/wiki/Sprint-2-(App))
-* [Sprint 3](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
-* [Sprint 4](https://github.com/mostpros1/repository/wiki/Sprint-4-(Dashboards))
-* [Sprint 5](https://github.com/mostpros1/repository/wiki/Sprint-5-(Chat-payments))
+* [Sprint 1 Web](https://github.com/mostpros1/repository/wiki/Sprint-1-(Web))
+* [Sprint 2 App](https://github.com/mostpros1/repository/wiki/Sprint-2-(App))
+* [Sprint 3 Web/App](https://github.com/mostpros1/repository/wiki/Sprint-3-(Web-App))
+* [Sprint 4 Dashboards](https://github.com/mostpros1/repository/wiki/Sprint-4-(Dashboards))
+* [Sprint 5 Chat/Payments](https://github.com/mostpros1/repository/wiki/Sprint-5-(Chat-payments))
 * [Sprint 6 QA Testing](https://github.com/mostpros1/repository/wiki/Sprint-(QA-Testing))
 
 ***
