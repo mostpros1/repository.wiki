@@ -70,3 +70,7 @@
 * Abdel: Quick fixes, medium fixes
 * Tarik: test development
 * Max/Robin/Timo/Jelani: General dev support
+
+**Sprint issues backlog**
+[Web Github Projects](https://github.com/orgs/mostpros1/projects/5)
+[App Github Projects](https://github.com/orgs/mostpros1/projects/6)
