@@ -72,5 +72,5 @@
 * Max/Robin/Timo/Jelani: General dev support
 
 **Sprint issues backlog**
-[Web Github Projects](https://github.com/orgs/mostpros1/projects/5)
-[App Github Projects](https://github.com/orgs/mostpros1/projects/6)
+* [Web Github Projects](https://github.com/orgs/mostpros1/projects/5)
+* [App Github Projects](https://github.com/orgs/mostpros1/projects/6)
