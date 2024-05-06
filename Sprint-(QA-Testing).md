@@ -54,6 +54,10 @@
 - Homepagina responsive en buttons verwijderen
 - Homeowner dashboard tab verwijderen
 - Vakspecialist naar het juiste dashboard
+- Icons onder de zoekbalk op de homepagina en bijbehorende backend functies
+- Mobiel alles bijwerkenz
+- Pixels naar rem
+- Dropdown hoofdberoep
 
 **Agenda sprint review:**
 * Introduction with sprint goal
