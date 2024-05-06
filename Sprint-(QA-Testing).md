@@ -32,6 +32,7 @@
 * Duration of review = 1 - 2 hours
 * All stakeholders present
 
+- Vacatures
 - Na het doorlopen van de offertestraat op de resultatenpagina komen (mostpros.com/nl/homeowner-dashboard/jobs/pro-overview)
 - Jobs status issue main JASMEET
 - Request jobs issue
@@ -50,6 +51,9 @@
 - Alles weghalen bij instellingen behalve wachtwoord en e-mail
 - Huidige status afbeeldingen
 - Alles in het Nederlands
+- Homepagina responsive en buttons verwijderen
+- Homeowner dashboard tab verwijderen
+- Vakspecialist naar het juiste dashboard
 
 **Agenda sprint review:**
 * Introduction with sprint goal
