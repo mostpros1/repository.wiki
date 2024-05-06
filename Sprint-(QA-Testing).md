@@ -32,6 +32,25 @@
 * Duration of review = 1 - 2 hours
 * All stakeholders present
 
+- Na het doorlopen van de offertestraat op de resultatenpagina komen (mostpros.com/nl/homeowner-dashboard/jobs/pro-overview)
+- Jobs status issue main JASMEET
+- Request jobs issue
+- Pending jobs issue
+- Current jobs issue
+- Finished jobs issue
+- Homeowner en homeprofessional title issue JASMEET
+- Stripe connect issue (account aanmaken)
+- Payment link issue (clickable, testmode - production, right amount)
+- Offerte en factuur issue (offerte kan nog niet gemaakt worden, factuur wel)
+- Chat (data chronologisch, e-mails naar gebruikersnaam of uuid, confirm of cancel, verstuur knop functioneel)
+- Calendar (Domits, standaardkeuzes, keuzes bevestigd melding) TIMON
+- Testaccounts
+- Reviews (gebruikersnaam/uuid)
+- Help (contactformulier en veelgestelde vragen buiten het dashboard plaatsen)
+- Alles weghalen bij instellingen behalve wachtwoord en e-mail
+- Huidige status afbeeldingen
+- Alles in het Nederlands
+
 **Agenda sprint review:**
 * Introduction with sprint goal
 * Presentation of completed items and demonstration of new feature
