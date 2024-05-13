@@ -7,6 +7,7 @@
 * [Sprint 6 QA Testing](https://github.com/mostpros1/repository/wiki/Sprint-(QA-Testing))
 * [Sprint 7 Apps Live](https://github.com/mostpros1/repository/wiki/Sprint-(Apps-Live))
 * [Sprint 8 Pro Experience](https://github.com/mostpros1/repository/wiki/Sprint-(Pro-Experience))
+* [Sprint 9 Pro Messaging Experience](https://github.com/mostpros1/repository/wiki/Sprint-(Pro-Messaging-Experience))
 -
 * [Sprint X Reviews](https://github.com/mostpros1/repository/wiki/Sprint-(Reviews))
 * [Sprint X API's](https://github.com/mostpros1/repository/wiki/Sprint-(API's))
