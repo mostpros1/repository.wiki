@@ -12,7 +12,9 @@
   * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
   * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
-  * [AWS Business Logic](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
+  * [AWS Cloud Infrastructure](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
+  * [Cyber Security](https://github.com/mostpros1/repository/wiki/Cyber-Security)
+  * [Compliance](https://github.com/mostpros1/repository/wiki/Compliance)
   * [APIs](https://github.com/mostpros1/repository/wiki/APIs)
   * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
   * [Debugging](https://github.com/mostpros1/repository/wiki/debugging)
@@ -25,8 +27,8 @@
 * [Learning the work environment](https://github.com/mostpros1/repository/wiki/Learning-the-work-environment)
 * [App resources](https://github.com/mostpros1/repository/wiki/App-resources)
 * [Icons](https://github.com/mostpros1/repository/wiki/Using-icons-with-React-Native)
-* [App onboarding home owner + dashboard](https://github.com/mostpros1/repository/wiki/App-onboarding-home-owner-with-dashboard)
-* [App onboarding pros + dashboard](https://github.com/mostpros1/repository/wiki/App-onboarding-home-professional-with-dashboard)
+* [App homeowner experience](https://github.com/mostpros1/repository/wiki/App-homeowner-experience)
+* [App pro experience](https://github.com/mostpros1/repository/wiki/App-pro-experience)
 * [App user profile management](https://github.com/mostpros1/repository/wiki/App-user-profile-management)
 * [App search](https://github.com/mostpros1/repository/wiki/App-Search)
 * [App payments](https://github.com/mostpros1/repository/wiki/App-payments)
@@ -36,8 +38,8 @@
 
 
 ## 💻  **Web**
-* [Web onboarding home owner + dashboard](https://github.com/mostpros1/repository/wiki/Web-onboarding-home-owner-with-dashboard)
-* [Web onboarding pros + dashboard](https://github.com/mostpros1/repository/wiki/Web-onboarding-home-professional-with-dashboard)
+* [Web homeowner experience](https://github.com/mostpros1/repository/wiki/Web-homeowner-experience)
+* [Web pro experience](https://github.com/mostpros1/repository/wiki/Web-pro-experience)
 * [Web user profile management](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
 * [Web payments](https://github.com/mostpros1/repository/wiki/Payments)
