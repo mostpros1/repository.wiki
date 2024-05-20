@@ -33,7 +33,7 @@
 * [App search](https://github.com/mostpros1/repository/wiki/App-Search)
 * [App payments](https://github.com/mostpros1/repository/wiki/App-payments)
 * [App booking & availability](https://github.com/mostpros1/repository/wiki/App-booking-&-availability)
-* [App chat](https://github.com/mostpros1/repository/wiki/App-chat)
+* [App messages](https://github.com/mostpros1/repository/wiki/App-messages)
 * [App reviews](https://github.com/mostpros1/repository/wiki/App-reviews)
 
 
@@ -44,7 +44,7 @@
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
 * [Web payments](https://github.com/mostpros1/repository/wiki/Payments)
 * [Web booking & availability](https://github.com/mostpros1/repository/wiki/Web-booking-&-availability)
-* [Web chat](https://github.com/mostpros1/repository/wiki/Web-Chat)
+* [Web messages](https://github.com/mostpros1/repository/wiki/Web-messages)
 * [Web reviews](https://github.com/mostpros1/repository/wiki/Web-reviews)
 * [Web help](https://github.com/mostpros1/repository/wiki/Web-help)
 * [Web admin panel](https://github.com/mostpros1/repository/wiki/Web-admin-panel)
