@@ -18,7 +18,11 @@ What I researched so far:
 Possibilities I see:
 
 Please advise.
+---
+Examples of debugging:
+- Tarik who was stuck and succeeded: https://github.com/mostpros1/repository/issues/240
 
+---
 first version context for new chats: 
 
 
@@ -46,6 +50,3 @@ I need assistance in debugging this code.
 
 {Code}
 
----
-Examples of debugging:
-- Tarik who was stuck and succeeded: https://github.com/mostpros1/repository/issues/240
