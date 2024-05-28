@@ -19,6 +19,33 @@ Possibilities I see:
 
 Please advise.
 
+first version context for new chats: 
+
+
+Mostpros is a company similar to Angi.com, currently in development. We utilize React and React Native for our front-end development, AWS for cloud services, and Cypress and Jest for testing. When providing code snippets or seeking assistance, assume the environment and frameworks mentioned.
+
+
+
+### Example Usage
+# Debugging Template
+
+```plaintext
+
+I need assistance in debugging this code.
+## Issue Summary
+{Issues}
+{Errors (if any)}
+## 
+
+## Context
+- OS: Windows 10
+- Software Version: 
+- Environment: Production
+
+## Code Snippet
+
+{Code}
+
 ---
 Examples of debugging:
 - Tarik who was stuck and succeeded: https://github.com/mostpros1/repository/issues/240
