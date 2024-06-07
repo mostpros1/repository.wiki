@@ -13,6 +13,7 @@
 **Sprint goal:**
 * Iterations sprint 1 - 9 (db, AWS, security, homeowner/pro experience, search, hire, messaging, pay, testing)
 * [Messaging Milestone](https://github.com/mostpros1/repository/milestone/13)
+* [Presentation Messaging Homeowner/pro](https://github.com/mostpros1/repository/issues/522)
 * [Web: Pro Messaging Experience](https://github.com/mostpros1/repository/issues/141)
 * [App: Pro Messaging Experience](https://github.com/mostpros1/repository/issues/142)
 
