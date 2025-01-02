@@ -22,28 +22,24 @@
 
 
 ## 📱  **App**
-* [Prerequisites](https://github.com/mostpros1/repository/wiki/Prerequisites)
-* [App project setup](https://github.com/mostpros1/repository/wiki/App-project-setup)
-* [Learning the work environment](https://github.com/mostpros1/repository/wiki/Learning-the-work-environment)
-* [App resources](https://github.com/mostpros1/repository/wiki/App-resources)
-* [Icons](https://github.com/mostpros1/repository/wiki/Using-icons-with-React-Native)
+* [App dev onboarding](https://github.com/mostpros1/repository/wiki/App-Dev-onboarding)
 * [App homeowner experience](https://github.com/mostpros1/repository/wiki/App-homeowner-experience)
 * [App pro experience](https://github.com/mostpros1/repository/wiki/App-pro-experience)
-* [App user profile management](https://github.com/mostpros1/repository/wiki/App-user-profile-management)
+* [App customer IAM (CIAM)](https://github.com/mostpros1/repository/wiki/App-customer-IAM-(CIAM))
 * [App search](https://github.com/mostpros1/repository/wiki/App-Search)
 * [App payments](https://github.com/mostpros1/repository/wiki/App-payments)
-* [App booking & availability](https://github.com/mostpros1/repository/wiki/App-booking-&-availability)
-* [App messages](https://github.com/mostpros1/repository/wiki/App-messages)
+* [App calendar & prices](https://github.com/mostpros1/repository/wiki/App-booking-&-availability)
+* [App messaging](https://github.com/mostpros1/repository/wiki/App-messages)
 * [App reviews](https://github.com/mostpros1/repository/wiki/App-reviews)
 
 
 ## 💻  **Web**
 * [Web homeowner experience](https://github.com/mostpros1/repository/wiki/Web-homeowner-experience)
 * [Web pro experience](https://github.com/mostpros1/repository/wiki/Web-pro-experience)
-* [Web user profile management](https://github.com/mostpros1/repository/wiki/Web-user-profile-management)
+* [Web customer IAM (CIAM)](https://github.com/mostpros1/repository/wiki/Web-customer-IAM-(CIAM))
 * [Web search](https://github.com/mostpros1/repository/wiki/Web-Search)
 * [Web payments](https://github.com/mostpros1/repository/wiki/Payments)
-* [Web booking & availability](https://github.com/mostpros1/repository/wiki/Web-booking-&-availability)
+* [Web calendar & prices](https://github.com/mostpros1/repository/wiki/Web-calendar-&-prices)
 * [Web messages](https://github.com/mostpros1/repository/wiki/Web-messages)
 * [Web reviews](https://github.com/mostpros1/repository/wiki/Web-reviews)
 * [Web help](https://github.com/mostpros1/repository/wiki/Web-help)
@@ -57,4 +53,4 @@
 * [Automated testing](https://github.com/mostpros1/repository/wiki/Cypress-automated-testing)
 
 ## 📈  **Other**
-* [Useful links](https://github.com/mostpros1/repository/wiki/Useful-Links)
+* ...
