@@ -1,4 +1,4 @@
-# This is a guide to everything you need to know to get integrated into app development at Mostpros
+## This is a guide to everything you need to know to get integrated into app development at Mostpros
 
 * https://github.com/mostpros1/repository/wiki/Prerequisites
 * https://github.com/mostpros1/repository/wiki/App-resources
