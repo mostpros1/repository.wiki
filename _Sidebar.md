@@ -14,7 +14,7 @@
   * [Developer Experience (DX)](https://github.com/mostpros1/repository/wiki/Developer-Experience-(DX))
   
 * **Tools**
-* [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
+  * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
   * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
   * [APIs](https://github.com/mostpros1/repository/wiki/APIs)
   * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
@@ -31,7 +31,6 @@
 * [App calendar & prices](https://github.com/mostpros1/repository/wiki/App-booking-&-availability)
 * [App messaging](https://github.com/mostpros1/repository/wiki/App-messages)
 * [App reviews](https://github.com/mostpros1/repository/wiki/App-reviews)
-
 
 ## 💻  **Web**
 * [Web homeowner experience](https://github.com/mostpros1/repository/wiki/Web-homeowner-experience)
