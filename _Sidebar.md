@@ -56,11 +56,11 @@
   * [Compliance](https://github.com/mostpros1/repository/wiki/Compliance)
 
 ## 🤖  **AI**
-  * [Data Foundation for AI
-  * [Generative AI
-  * [Machine Learning
-  * [AI Infrastructure
-  * [AI Services
+  * Data Foundation for AI
+  * Generative AI
+  * Machine Learning
+  * AI Infrastructure
+  * AI Services
 
 ## 📈  **Other**
 * ...
