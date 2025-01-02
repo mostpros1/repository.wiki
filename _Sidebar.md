@@ -4,22 +4,26 @@
   * [Github projects](https://github.com/mostpros1/repository/wiki/GitHub-Projects)
   * [UX/UI Design Sprints](https://github.com/mostpros1/repository/wiki/UX-UI-Design-Sprints/)
 * **General workflow**
-  * [Code conventions](https://github.com/mostpros1/repository/wiki/Code-Conventions)
+  * Programming
+  * [AWS Cloud Engineering](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
+  * DevOps
+  * Observability
+  * Site Reliability Engineering (SRE)
+  * Scripting
+  * Agile Scrum
+  * Developer Experience (DX)
+
   * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
   * [Github workflow](https://github.com/mostpros1/repository/wiki/Github-Workflow)
-  * [Quick/Medium fixes](https://github.com/mostpros1/repository/wiki/Quick-medium-fixes)
   * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
-  * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
-  * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
+  
 * **Tools**
-  * [AWS Cloud Infrastructure](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
-  * [Cyber Security](https://github.com/mostpros1/repository/wiki/Cyber-Security)
-  * [Compliance](https://github.com/mostpros1/repository/wiki/Compliance)
+* [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
+  * [Daily Summaries](https://github.com/mostpros1/repository/wiki/Guide-for-Writing-Daily-Activity-Summaries)
   * [APIs](https://github.com/mostpros1/repository/wiki/APIs)
   * [FAQ](https://github.com/mostpros1/repository/wiki/Frequently-Asked-Questions-%5BFAQ%5D)
   * [Debugging](https://github.com/mostpros1/repository/wiki/debugging)
   * [Disaster recovery](https://github.com/mostpros1/repository/wiki/Disaster-Recovery)
-
 
 ## 📱  **App**
 * [App dev onboarding](https://github.com/mostpros1/repository/wiki/App-Dev-onboarding)
@@ -51,6 +55,17 @@
 * [AWS testing tools](https://github.com/mostpros1/repository/wiki/AWS-testing-tools)
 * [Cypress and Jest](https://github.com/mostpros1/repository/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
 * [Automated testing](https://github.com/mostpros1/repository/wiki/Cypress-automated-testing)
+
+## 🛡️  **Security**
+  * [Cyber Security](https://github.com/mostpros1/repository/wiki/Cyber-Security)
+  * [Compliance](https://github.com/mostpros1/repository/wiki/Compliance)
+
+## 🤖  **AI**
+  * [Data Foundation for AI
+  * [Generative AI
+  * [Machine Learning
+  * [AI Infrastructure
+  * [AI Services
 
 ## 📈  **Other**
 * ...
