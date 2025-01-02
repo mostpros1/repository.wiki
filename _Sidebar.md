@@ -46,7 +46,7 @@
 * [Web admin panel](https://github.com/mostpros1/repository/wiki/Web-admin-panel)
 
 ## 📈  **Testing**
-* [Testing 101](https://github.com/mostpros1/repository/wiki/Testing-101)
+* [Quality Assurance (QA)](https://github.com/mostpros1/repository/wiki/Quality-Assurance-(QA))
 * [Checklist testing](https://github.com/mostpros1/repository/wiki/Checklist-Testing)
 * [AWS testing tools](https://github.com/mostpros1/repository/wiki/AWS-testing-tools)
 * [Cypress and Jest](https://github.com/mostpros1/repository/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
