@@ -2,7 +2,7 @@ Programming
 
 * [Visual role-based and skill-based roadmaps for onboarding engineers](https://roadmap.sh/roadmaps)
 * Visual onboarding [frontend](https://roadmap.sh/frontend), [backend](https://roadmap.sh/backend), [fullstack](https://roadmap.sh/full-stack), [engineering manager](https://roadmap.sh/engineering-manager), ...
-[Code conventions](https://github.com/mostpros1/repository/wiki/Code-Conventions)
+* [Code conventions](https://github.com/mostpros1/repository/wiki/Code-Conventions)
 
 Laws of engineering
 
