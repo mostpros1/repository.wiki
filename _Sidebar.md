@@ -4,18 +4,14 @@
   * [Github projects](https://github.com/mostpros1/repository/wiki/GitHub-Projects)
   * [UX/UI Design Sprints](https://github.com/mostpros1/repository/wiki/UX-UI-Design-Sprints/)
 * **General workflow**
-  * Programming
+  * [Programming](https://github.com/mostpros1/repository/wiki/Programming)
   * [AWS Cloud Engineering](https://github.com/mostpros1/repository/wiki/AWS-Business-Logic)
-  * DevOps
-  * Observability
-  * Site Reliability Engineering (SRE)
-  * Scripting
-  * Agile Scrum
-  * Developer Experience (DX)
-
-  * [Github basics](https://github.com/mostpros1/repository/wiki/Github-basics)
-  * [Github workflow](https://github.com/mostpros1/repository/wiki/Github-Workflow)
-  * [Code pipeline](https://github.com/mostpros1/repository/wiki/Code-Pipeline)
+  * [DevOps](https://github.com/mostpros1/repository/wiki/DevOps)
+  * [Observability](https://github.com/mostpros1/repository/wiki/Observability)
+  * [Site Reliability Engineering (SRE)](https://github.com/mostpros1/repository/wiki/Site-Reliability-Engineering-(SRE))
+  * [Scripting](https://github.com/mostpros1/repository/wiki/Scripting)
+  * [Agile Scrum](https://github.com/mostpros1/repository/wiki/Agile-Scrum)
+  * [Developer Experience (DX)](https://github.com/mostpros1/repository/wiki/Developer-Experience-(DX))
   
 * **Tools**
 * [Database schema design](https://github.com/mostpros1/repository/wiki/Database-schema-design)
